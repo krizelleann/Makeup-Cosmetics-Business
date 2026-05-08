@@ -1,0 +1,1001 @@
+Product_ID,Product_Name,Brand,Category,Shade,Customer_Gender,Payment_Method,Units_Sold,Price,Rating,Order_Date,Delivery_Date
+P1,Product_1,MAC,Concealer,Pink,Female,Cash,2,604.45,1.6,2025-03-28,2025-03-29
+P2,Product_2,Dior,Concealer,Red,Male,Credit Card,15,1584.59,4.5,2025-04-20,2025-04-26
+P3,Product_3,Maybelline,Mascara,Red,Male,PayPal,8,2828.16,3.5,2025-02-10,2025-02-14
+P4,Product_4,MAC,Foundation,Brown,Male,GCash,19,1640.68,4.3,2025-11-03,2025-11-04
+P5,Product_5,Maybelline,Concealer,Red,Male,GCash,11,2472.76,4.3,2025-07-05,2025-07-07
+P6,Product_6,Fenty Beauty,Lipstick,Nude,Female,Cash,16,1159.07,4.0,2025-08-12,2025-08-18
+P7,Product_7,MAC,Mascara,Nude,Female,GCash,16,663.44,2.7,2025-12-10,2025-12-13
+P8,Product_8,Fenty Beauty,Foundation,Coral,Female,PayPal,6,688.85,3.1,2025-10-26,2025-10-27
+P9,Product_9,Maybelline,Concealer,Nude,Female,Credit Card,1,1698.96,3.1,2025-12-22,2025-12-24
+P10,Product_10,Dior,Lipstick,Red,Male,Cash,5,1684.5,4.2,2025-01-29,2025-02-01
+P11,Product_11,Dior,Lipstick,Brown,Female,GCash,8,2167.87,1.7,2025-03-16,2025-03-20
+P12,Product_12,MAC,Foundation,Pink,Male,GCash,13,2917.28,4.6,2025-06-19,2025-06-21
+P13,Product_13,Rare Beauty,Concealer,Nude,Male,Cash,14,260.78,4.4,2025-07-22,2025-07-25
+P14,Product_14,Maybelline,Foundation,Brown,Female,Credit Card,4,285.25,4.9,2025-08-14,2025-08-19
+P15,Product_15,Rare Beauty,Foundation,Pink,Female,Cash,7,2600.05,2.0,2025-12-16,2025-12-19
+P16,Product_16,Rare Beauty,Concealer,Pink,Female,GCash,13,2062.13,3.4,2025-05-08,2025-05-11
+P17,Product_17,MAC,Foundation,Nude,Male,Cash,18,262.4,3.1,2025-01-19,2025-01-26
+P18,Product_18,MAC,Foundation,Red,Male,PayPal,1,1066.27,1.4,2025-06-02,2025-06-03
+P19,Product_19,MAC,Mascara,Pink,Female,PayPal,15,1799.43,1.8,2025-02-03,2025-02-10
+P20,Product_20,Maybelline,Foundation,Brown,Female,Credit Card,3,1199.86,1.1,2025-10-26,2025-11-02
+P21,Product_21,Maybelline,Blush,Nude,Male,Cash,6,1971.91,3.0,2025-07-19,2025-07-21
+P22,Product_22,MAC,Concealer,Pink,Female,Credit Card,3,1719.6,4.7,2025-03-25,2025-03-31
+P23,Product_23,Maybelline,Foundation,Nude,Male,Cash,2,295.91,2.9,2025-11-23,2025-11-30
+P24,Product_24,Rare Beauty,Lipstick,Pink,Male,Cash,17,1054.92,2.3,2025-10-23,2025-10-29
+P25,Product_25,Fenty Beauty,Blush,Brown,Female,PayPal,19,1147.79,3.5,2025-08-09,2025-08-16
+P26,Product_26,Dior,Blush,Nude,Male,Credit Card,20,1052.76,4.4,2025-04-04,2025-04-08
+P27,Product_27,Maybelline,Mascara,Red,Male,Cash,6,1385.42,3.3,2025-09-12,2025-09-16
+P28,Product_28,Fenty Beauty,Foundation,Brown,Female,PayPal,18,2498.77,1.5,2025-07-21,2025-07-25
+P29,Product_29,MAC,Blush,Pink,Female,Credit Card,4,2745.39,3.1,2025-04-15,2025-04-21
+P30,Product_30,Maybelline,Concealer,Brown,Male,PayPal,17,2110.8,3.2,2025-09-19,2025-09-24
+P31,Product_31,Dior,Mascara,Pink,Male,Credit Card,6,1047.35,2.5,2025-12-26,2026-01-02
+P32,Product_32,Dior,Mascara,Pink,Female,Cash,6,2398.83,3.9,2025-08-10,2025-08-16
+P33,Product_33,Fenty Beauty,Concealer,Red,Male,Cash,15,1153.17,2.7,2025-12-17,2025-12-18
+P34,Product_34,MAC,Concealer,Brown,Female,GCash,4,670.52,2.9,2025-11-30,2025-12-06
+P35,Product_35,Fenty Beauty,Foundation,Brown,Male,PayPal,19,2794.33,3.3,2025-03-24,2025-03-29
+P36,Product_36,Maybelline,Foundation,Coral,Female,PayPal,15,828.52,4.1,2025-09-29,2025-09-30
+P37,Product_37,Rare Beauty,Concealer,Pink,Female,Credit Card,13,958.19,4.4,2025-06-23,2025-06-27
+P38,Product_38,Maybelline,Foundation,Pink,Male,Credit Card,11,1226.86,3.3,2025-05-20,2025-05-24
+P39,Product_39,Fenty Beauty,Blush,Brown,Female,GCash,11,2961.43,1.0,2025-01-16,2025-01-19
+P40,Product_40,Rare Beauty,Blush,Pink,Female,Credit Card,11,1953.69,4.3,2025-12-15,2025-12-22
+P41,Product_41,Dior,Lipstick,Brown,Female,Cash,20,1300.46,1.8,2025-08-14,2025-08-15
+P42,Product_42,Maybelline,Concealer,Brown,Male,GCash,7,2918.13,4.0,2025-11-21,2025-11-24
+P43,Product_43,Fenty Beauty,Concealer,Pink,Male,PayPal,12,2669.16,4.0,2025-04-09,2025-04-12
+P44,Product_44,Maybelline,Concealer,Red,Female,GCash,16,1353.09,2.3,2025-03-29,2025-03-30
+P45,Product_45,Dior,Concealer,Nude,Male,Cash,6,1528.42,3.2,2025-08-10,2025-08-13
+P46,Product_46,Fenty Beauty,Concealer,Nude,Male,Credit Card,14,1335.84,2.3,2025-10-01,2025-10-06
+P47,Product_47,Fenty Beauty,Concealer,Nude,Female,Credit Card,14,2098.9,4.2,2025-04-02,2025-04-04
+P48,Product_48,Maybelline,Concealer,Nude,Male,PayPal,20,2232.98,1.1,2025-02-12,2025-02-14
+P49,Product_49,Dior,Mascara,Red,Female,Cash,13,1073.52,4.4,2025-04-04,2025-04-10
+P50,Product_50,MAC,Blush,Nude,Male,Credit Card,7,2420.73,3.7,2025-09-30,2025-10-03
+P51,Product_51,Maybelline,Concealer,Pink,Female,Cash,18,2312.26,2.0,2025-05-15,2025-05-18
+P52,Product_52,Maybelline,Concealer,Coral,Male,Credit Card,11,2086.62,4.1,2025-05-18,2025-05-25
+P53,Product_53,Rare Beauty,Concealer,Coral,Male,GCash,18,1595.68,2.5,2025-04-02,2025-04-08
+P54,Product_54,Maybelline,Lipstick,Brown,Female,PayPal,18,1939.5,2.8,2025-03-09,2025-03-11
+P55,Product_55,Rare Beauty,Lipstick,Pink,Female,PayPal,16,658.99,3.8,2025-02-11,2025-02-16
+P56,Product_56,Fenty Beauty,Blush,Brown,Male,PayPal,16,606.45,1.2,2025-08-29,2025-08-31
+P57,Product_57,MAC,Foundation,Pink,Female,GCash,13,874.53,1.6,2025-11-12,2025-11-13
+P58,Product_58,Dior,Foundation,Pink,Male,Credit Card,2,825.21,4.3,2025-07-07,2025-07-09
+P59,Product_59,Rare Beauty,Mascara,Nude,Male,Credit Card,3,2088.08,4.5,2025-04-22,2025-04-25
+P60,Product_60,Rare Beauty,Lipstick,Brown,Male,GCash,8,802.34,4.4,2025-02-15,2025-02-16
+P61,Product_61,Fenty Beauty,Mascara,Red,Male,GCash,5,547.99,1.7,2025-11-16,2025-11-17
+P62,Product_62,Maybelline,Lipstick,Nude,Female,Credit Card,5,1862.57,1.7,2025-08-15,2025-08-22
+P63,Product_63,Dior,Lipstick,Nude,Male,GCash,9,2956.44,4.8,2025-05-10,2025-05-16
+P64,Product_64,Dior,Blush,Coral,Female,Cash,20,2934.2,2.0,2025-03-24,2025-03-28
+P65,Product_65,Rare Beauty,Concealer,Brown,Male,PayPal,2,1681.45,4.4,2025-04-17,2025-04-18
+P66,Product_66,Dior,Blush,Nude,Male,Cash,2,1990.0,1.4,2025-04-22,2025-04-25
+P67,Product_67,Dior,Lipstick,Brown,Male,Cash,5,1991.81,4.8,2025-05-30,2025-06-01
+P68,Product_68,Rare Beauty,Mascara,Pink,Female,PayPal,17,529.03,3.1,2025-07-01,2025-07-08
+P69,Product_69,MAC,Blush,Coral,Female,GCash,12,807.53,1.5,2025-08-08,2025-08-12
+P70,Product_70,Maybelline,Mascara,Pink,Female,PayPal,19,1129.08,2.7,2025-09-29,2025-10-05
+P71,Product_71,Dior,Lipstick,Brown,Female,GCash,11,2710.85,1.9,2025-06-14,2025-06-16
+P72,Product_72,Rare Beauty,Lipstick,Red,Male,Credit Card,9,965.66,3.3,2025-06-20,2025-06-21
+P73,Product_73,Rare Beauty,Lipstick,Pink,Female,Credit Card,14,517.27,4.6,2025-08-11,2025-08-16
+P74,Product_74,Dior,Concealer,Pink,Female,Credit Card,8,2577.54,2.0,2025-10-05,2025-10-11
+P75,Product_75,Maybelline,Mascara,Nude,Male,GCash,6,697.54,2.4,2025-02-14,2025-02-17
+P76,Product_76,MAC,Blush,Pink,Female,Cash,6,514.4,3.3,2025-03-24,2025-03-29
+P77,Product_77,Rare Beauty,Concealer,Brown,Male,Cash,14,1152.79,4.9,2025-10-06,2025-10-13
+P78,Product_78,Rare Beauty,Blush,Red,Male,PayPal,16,1887.43,4.7,2025-11-11,2025-11-13
+P79,Product_79,Fenty Beauty,Concealer,Red,Male,PayPal,13,1155.42,3.3,2025-03-23,2025-03-28
+P80,Product_80,Maybelline,Foundation,Pink,Male,GCash,1,350.73,4.2,2025-06-29,2025-07-02
+P81,Product_81,Fenty Beauty,Concealer,Nude,Male,Cash,19,684.64,3.0,2025-07-20,2025-07-23
+P82,Product_82,MAC,Blush,Nude,Male,PayPal,1,2228.97,2.8,2025-09-11,2025-09-16
+P83,Product_83,MAC,Mascara,Nude,Male,GCash,18,2173.97,4.8,2025-12-23,2025-12-25
+P84,Product_84,Maybelline,Blush,Nude,Male,Credit Card,10,2107.56,4.1,2025-02-04,2025-02-05
+P85,Product_85,MAC,Concealer,Brown,Female,Cash,4,1092.48,3.9,2025-02-15,2025-02-21
+P86,Product_86,MAC,Lipstick,Red,Female,Credit Card,8,1254.61,3.6,2025-06-06,2025-06-12
+P87,Product_87,Maybelline,Lipstick,Brown,Male,PayPal,9,882.91,4.8,2025-10-02,2025-10-03
+P88,Product_88,MAC,Foundation,Nude,Female,PayPal,13,1951.76,3.5,2025-10-29,2025-11-05
+P89,Product_89,Dior,Blush,Coral,Male,GCash,12,552.48,2.2,2025-01-26,2025-01-28
+P90,Product_90,MAC,Foundation,Coral,Male,PayPal,9,229.34,3.8,2025-04-09,2025-04-15
+P91,Product_91,Maybelline,Concealer,Coral,Male,PayPal,19,505.79,3.7,2025-09-03,2025-09-05
+P92,Product_92,Fenty Beauty,Lipstick,Coral,Female,Cash,14,1147.0,3.0,2025-01-12,2025-01-19
+P93,Product_93,Rare Beauty,Mascara,Coral,Female,Cash,15,1448.12,3.4,2025-09-21,2025-09-26
+P94,Product_94,Maybelline,Mascara,Red,Male,PayPal,16,1448.44,2.0,2025-03-29,2025-04-02
+P95,Product_95,Fenty Beauty,Foundation,Red,Male,GCash,11,2100.86,3.2,2025-03-29,2025-03-30
+P96,Product_96,Rare Beauty,Foundation,Red,Male,PayPal,20,2930.97,3.5,2025-11-29,2025-12-03
+P97,Product_97,Maybelline,Foundation,Nude,Female,Credit Card,3,1247.77,2.8,2025-11-26,2025-12-01
+P98,Product_98,MAC,Lipstick,Red,Female,Credit Card,10,2763.42,3.8,2025-10-04,2025-10-07
+P99,Product_99,Fenty Beauty,Foundation,Pink,Female,GCash,12,1678.69,2.0,2025-08-25,2025-08-30
+P100,Product_100,MAC,Concealer,Red,Female,Credit Card,6,1096.72,2.9,2025-03-22,2025-03-26
+P101,Product_101,Dior,Mascara,Nude,Female,PayPal,7,1951.08,1.5,2025-05-27,2025-06-01
+P102,Product_102,Rare Beauty,Lipstick,Red,Female,PayPal,4,1866.38,4.1,2025-12-29,2026-01-01
+P103,Product_103,Fenty Beauty,Mascara,Pink,Female,Cash,2,1073.02,4.8,2025-02-12,2025-02-18
+P104,Product_104,MAC,Concealer,Pink,Female,GCash,11,884.96,3.2,2025-06-17,2025-06-23
+P105,Product_105,MAC,Lipstick,Brown,Female,Credit Card,18,1018.46,1.0,2025-05-02,2025-05-09
+P106,Product_106,Rare Beauty,Foundation,Brown,Female,Credit Card,4,2558.39,1.9,2025-11-25,2025-12-01
+P107,Product_107,Fenty Beauty,Concealer,Pink,Male,Credit Card,7,2245.71,4.9,2025-05-28,2025-06-03
+P108,Product_108,Rare Beauty,Concealer,Red,Female,PayPal,10,826.14,3.9,2025-05-20,2025-05-26
+P109,Product_109,Fenty Beauty,Foundation,Brown,Female,GCash,4,918.17,2.5,2025-08-29,2025-09-05
+P110,Product_110,Fenty Beauty,Lipstick,Red,Female,PayPal,16,1175.94,2.9,2025-12-14,2025-12-17
+P111,Product_111,MAC,Foundation,Pink,Female,PayPal,17,1424.96,1.0,2025-08-15,2025-08-22
+P112,Product_112,MAC,Concealer,Red,Female,Cash,15,1696.97,3.6,2025-04-10,2025-04-17
+P113,Product_113,Rare Beauty,Concealer,Brown,Male,Cash,2,390.01,3.2,2025-12-14,2025-12-19
+P114,Product_114,Rare Beauty,Foundation,Brown,Female,PayPal,19,2160.12,4.2,2025-10-24,2025-10-27
+P115,Product_115,Rare Beauty,Mascara,Brown,Male,GCash,18,1693.2,2.1,2025-05-19,2025-05-21
+P116,Product_116,MAC,Lipstick,Nude,Female,PayPal,10,1470.25,2.3,2025-05-09,2025-05-14
+P117,Product_117,MAC,Lipstick,Red,Male,Credit Card,9,1248.37,4.5,2025-01-05,2025-01-09
+P118,Product_118,Maybelline,Lipstick,Coral,Female,GCash,1,2775.4,3.9,2025-12-02,2025-12-08
+P119,Product_119,MAC,Foundation,Pink,Male,Credit Card,5,2058.1,2.3,2025-08-25,2025-08-27
+P120,Product_120,MAC,Foundation,Brown,Male,GCash,12,1151.48,2.0,2025-06-18,2025-06-21
+P121,Product_121,Dior,Blush,Pink,Male,GCash,13,2706.02,2.0,2025-12-09,2025-12-11
+P122,Product_122,Maybelline,Mascara,Pink,Female,Cash,4,277.0,2.4,2025-11-27,2025-12-03
+P123,Product_123,Maybelline,Blush,Red,Male,GCash,11,2895.11,1.5,2025-05-19,2025-05-25
+P124,Product_124,MAC,Mascara,Red,Male,PayPal,19,2656.61,3.3,2025-11-22,2025-11-23
+P125,Product_125,Rare Beauty,Blush,Pink,Female,Credit Card,2,2671.5,3.8,2025-10-28,2025-10-30
+P126,Product_126,MAC,Concealer,Pink,Male,GCash,11,2934.81,4.2,2025-11-21,2025-11-28
+P127,Product_127,MAC,Blush,Brown,Female,PayPal,10,2824.25,4.6,2025-10-29,2025-10-31
+P128,Product_128,MAC,Blush,Coral,Female,GCash,18,324.41,4.5,2025-05-30,2025-06-02
+P129,Product_129,Rare Beauty,Blush,Nude,Female,PayPal,2,2309.45,4.5,2025-06-20,2025-06-25
+P130,Product_130,Maybelline,Concealer,Nude,Female,Cash,17,2187.83,1.5,2025-01-10,2025-01-16
+P131,Product_131,MAC,Blush,Nude,Male,PayPal,10,2701.09,2.2,2025-05-15,2025-05-16
+P132,Product_132,Rare Beauty,Lipstick,Pink,Male,GCash,2,1403.99,3.7,2025-04-01,2025-04-06
+P133,Product_133,Dior,Concealer,Red,Male,PayPal,13,2293.36,4.7,2025-08-03,2025-08-05
+P134,Product_134,Rare Beauty,Blush,Nude,Female,GCash,5,1793.53,4.2,2025-05-03,2025-05-09
+P135,Product_135,MAC,Concealer,Nude,Male,GCash,1,2808.02,2.7,2025-12-11,2025-12-14
+P136,Product_136,MAC,Foundation,Red,Female,Credit Card,2,1455.8,4.9,2025-01-30,2025-02-06
+P137,Product_137,Rare Beauty,Lipstick,Brown,Female,GCash,14,851.78,2.3,2025-06-19,2025-06-24
+P138,Product_138,Maybelline,Blush,Pink,Male,Cash,9,434.62,2.8,2025-03-27,2025-03-31
+P139,Product_139,MAC,Concealer,Pink,Female,PayPal,6,1160.41,4.4,2025-12-19,2025-12-23
+P140,Product_140,Maybelline,Blush,Nude,Female,Cash,8,966.94,3.2,2025-12-07,2025-12-08
+P141,Product_141,Rare Beauty,Mascara,Coral,Male,PayPal,6,2558.2,2.4,2025-03-19,2025-03-23
+P142,Product_142,Maybelline,Blush,Pink,Female,PayPal,12,1668.58,3.7,2025-07-01,2025-07-07
+P143,Product_143,Dior,Blush,Red,Male,Cash,6,1460.43,2.6,2025-02-19,2025-02-25
+P144,Product_144,Maybelline,Foundation,Brown,Female,GCash,5,2984.86,3.0,2025-03-25,2025-03-29
+P145,Product_145,Rare Beauty,Mascara,Brown,Male,PayPal,20,1065.43,3.4,2025-06-24,2025-06-27
+P146,Product_146,Fenty Beauty,Concealer,Red,Female,PayPal,12,1187.68,1.3,2025-11-24,2025-12-01
+P147,Product_147,MAC,Mascara,Coral,Male,Credit Card,9,2009.38,4.8,2025-04-28,2025-05-01
+P148,Product_148,Rare Beauty,Lipstick,Pink,Female,GCash,14,1566.22,2.2,2025-10-17,2025-10-22
+P149,Product_149,MAC,Concealer,Nude,Male,Cash,9,1043.88,2.1,2025-07-06,2025-07-08
+P150,Product_150,Maybelline,Mascara,Nude,Male,PayPal,13,933.36,4.2,2025-12-16,2025-12-22
+P151,Product_151,Fenty Beauty,Lipstick,Nude,Female,PayPal,14,1192.76,1.5,2025-11-17,2025-11-23
+P152,Product_152,Fenty Beauty,Foundation,Nude,Male,Credit Card,1,2924.64,1.5,2025-05-10,2025-05-13
+P153,Product_153,MAC,Lipstick,Coral,Male,PayPal,1,1142.75,3.1,2025-04-29,2025-05-02
+P154,Product_154,Fenty Beauty,Lipstick,Nude,Female,Credit Card,19,1998.34,4.8,2025-02-01,2025-02-02
+P155,Product_155,Fenty Beauty,Lipstick,Nude,Male,GCash,6,1803.46,2.6,2026-01-01,2026-01-02
+P156,Product_156,Dior,Foundation,Red,Male,Credit Card,3,2376.57,2.1,2025-07-29,2025-08-05
+P157,Product_157,Maybelline,Blush,Nude,Male,Credit Card,3,594.58,2.7,2025-06-04,2025-06-10
+P158,Product_158,MAC,Lipstick,Nude,Female,Credit Card,8,2675.42,4.1,2025-10-11,2025-10-12
+P159,Product_159,Rare Beauty,Blush,Pink,Female,GCash,6,451.51,1.1,2025-03-19,2025-03-25
+P160,Product_160,Fenty Beauty,Concealer,Pink,Female,Credit Card,9,1687.86,2.3,2025-06-29,2025-07-05
+P161,Product_161,Maybelline,Mascara,Red,Male,GCash,6,822.55,3.3,2025-07-30,2025-08-04
+P162,Product_162,Rare Beauty,Mascara,Nude,Female,Cash,10,1939.1,4.9,2025-08-31,2025-09-07
+P163,Product_163,Rare Beauty,Concealer,Coral,Female,Cash,2,1338.8,2.4,2025-07-12,2025-07-16
+P164,Product_164,Rare Beauty,Lipstick,Red,Male,PayPal,16,210.28,1.1,2025-10-19,2025-10-22
+P165,Product_165,Fenty Beauty,Foundation,Coral,Female,Credit Card,5,2464.58,3.0,2025-04-25,2025-04-29
+P166,Product_166,Rare Beauty,Blush,Brown,Female,PayPal,16,2685.33,4.9,2025-09-26,2025-10-03
+P167,Product_167,MAC,Mascara,Red,Male,Credit Card,16,560.15,4.6,2025-12-26,2025-12-27
+P168,Product_168,Fenty Beauty,Concealer,Nude,Female,PayPal,5,1992.31,4.6,2025-05-05,2025-05-07
+P169,Product_169,MAC,Blush,Brown,Female,GCash,6,2752.43,1.1,2025-05-19,2025-05-26
+P170,Product_170,Dior,Mascara,Brown,Female,PayPal,9,2216.92,2.2,2025-09-29,2025-10-04
+P171,Product_171,Dior,Mascara,Nude,Female,Credit Card,3,1876.38,3.4,2025-01-20,2025-01-22
+P172,Product_172,Fenty Beauty,Lipstick,Nude,Female,GCash,17,2549.15,2.7,2025-07-18,2025-07-22
+P173,Product_173,Fenty Beauty,Blush,Brown,Male,Cash,2,2959.89,3.3,2025-09-19,2025-09-26
+P174,Product_174,Fenty Beauty,Blush,Nude,Female,GCash,7,2943.15,2.3,2025-05-05,2025-05-11
+P175,Product_175,Dior,Mascara,Brown,Female,PayPal,7,1701.41,4.9,2025-04-05,2025-04-11
+P176,Product_176,MAC,Foundation,Pink,Male,Credit Card,16,2365.33,4.0,2025-10-19,2025-10-21
+P177,Product_177,Maybelline,Mascara,Pink,Female,PayPal,16,2044.48,4.2,2025-03-04,2025-03-07
+P178,Product_178,Fenty Beauty,Foundation,Brown,Male,Cash,16,1507.19,3.4,2025-01-14,2025-01-17
+P179,Product_179,Maybelline,Foundation,Pink,Female,Credit Card,20,2038.56,1.9,2025-11-05,2025-11-06
+P180,Product_180,Rare Beauty,Lipstick,Red,Male,GCash,6,764.13,2.5,2025-07-26,2025-07-30
+P181,Product_181,Rare Beauty,Concealer,Red,Female,GCash,7,659.81,2.9,2025-04-07,2025-04-09
+P182,Product_182,Maybelline,Mascara,Pink,Male,PayPal,1,739.37,1.8,2025-11-30,2025-12-05
+P183,Product_183,Fenty Beauty,Concealer,Nude,Female,GCash,2,2747.74,1.9,2025-01-13,2025-01-20
+P184,Product_184,Fenty Beauty,Mascara,Red,Female,Cash,4,420.57,2.1,2025-09-06,2025-09-07
+P185,Product_185,MAC,Foundation,Pink,Male,PayPal,3,233.16,2.0,2025-06-25,2025-06-28
+P186,Product_186,Rare Beauty,Foundation,Pink,Female,PayPal,11,1545.78,1.2,2025-12-26,2025-12-31
+P187,Product_187,Rare Beauty,Blush,Pink,Female,GCash,1,2286.86,2.3,2025-12-10,2025-12-11
+P188,Product_188,Fenty Beauty,Mascara,Coral,Female,Cash,17,2835.3,3.8,2025-11-21,2025-11-23
+P189,Product_189,Rare Beauty,Mascara,Coral,Male,Cash,3,1655.86,4.1,2025-10-20,2025-10-22
+P190,Product_190,Dior,Foundation,Red,Female,Cash,8,1422.55,2.2,2025-11-06,2025-11-09
+P191,Product_191,Rare Beauty,Concealer,Coral,Female,PayPal,15,326.59,4.4,2025-06-30,2025-07-05
+P192,Product_192,Dior,Lipstick,Pink,Male,Credit Card,3,2099.98,4.3,2025-07-22,2025-07-25
+P193,Product_193,MAC,Lipstick,Red,Female,PayPal,8,1205.11,2.0,2025-01-27,2025-01-31
+P194,Product_194,Dior,Foundation,Pink,Male,PayPal,17,223.11,1.9,2025-10-11,2025-10-12
+P195,Product_195,Dior,Concealer,Coral,Female,PayPal,13,2908.49,3.5,2025-07-24,2025-07-31
+P196,Product_196,Maybelline,Concealer,Nude,Male,PayPal,15,2660.31,4.3,2025-11-21,2025-11-28
+P197,Product_197,Fenty Beauty,Foundation,Red,Male,Credit Card,2,2824.22,1.8,2025-07-20,2025-07-23
+P198,Product_198,Maybelline,Blush,Nude,Male,Cash,16,1081.76,4.9,2025-10-27,2025-10-30
+P199,Product_199,MAC,Mascara,Pink,Male,Cash,6,1568.44,4.5,2025-11-23,2025-11-29
+P200,Product_200,Dior,Lipstick,Red,Male,Credit Card,12,1446.53,4.0,2025-09-06,2025-09-08
+P201,Product_201,Dior,Foundation,Nude,Female,PayPal,17,2303.04,3.9,2025-05-01,2025-05-04
+P202,Product_202,Rare Beauty,Foundation,Coral,Female,Cash,5,2567.44,1.9,2025-06-20,2025-06-25
+P203,Product_203,MAC,Lipstick,Coral,Male,PayPal,5,1366.63,2.4,2025-01-17,2025-01-19
+P204,Product_204,Rare Beauty,Lipstick,Nude,Male,PayPal,14,2974.82,4.6,2025-12-24,2025-12-25
+P205,Product_205,Dior,Concealer,Nude,Female,Cash,6,251.22,4.9,2025-09-28,2025-10-05
+P206,Product_206,Dior,Blush,Brown,Female,Cash,17,263.63,2.6,2025-09-06,2025-09-12
+P207,Product_207,MAC,Concealer,Nude,Male,Credit Card,6,1209.48,1.2,2025-02-25,2025-03-04
+P208,Product_208,Rare Beauty,Blush,Coral,Female,GCash,5,2671.04,4.7,2025-03-11,2025-03-12
+P209,Product_209,MAC,Blush,Coral,Male,Cash,2,768.14,2.6,2025-04-05,2025-04-06
+P210,Product_210,Dior,Mascara,Brown,Female,Cash,1,267.11,1.8,2025-03-08,2025-03-11
+P211,Product_211,MAC,Foundation,Pink,Male,GCash,7,808.11,3.2,2025-01-27,2025-01-29
+P212,Product_212,Rare Beauty,Foundation,Pink,Male,PayPal,20,873.36,4.6,2025-04-22,2025-04-29
+P213,Product_213,Fenty Beauty,Lipstick,Brown,Male,GCash,15,1554.23,3.0,2025-05-25,2025-05-28
+P214,Product_214,MAC,Foundation,Brown,Male,PayPal,15,928.36,2.5,2025-10-21,2025-10-24
+P215,Product_215,Rare Beauty,Mascara,Brown,Male,GCash,18,1052.47,4.6,2025-01-07,2025-01-09
+P216,Product_216,Rare Beauty,Lipstick,Red,Male,Credit Card,7,1620.62,4.6,2025-05-04,2025-05-07
+P217,Product_217,Rare Beauty,Lipstick,Brown,Female,Cash,20,2748.76,2.1,2025-04-12,2025-04-15
+P218,Product_218,Fenty Beauty,Lipstick,Pink,Male,PayPal,20,1409.79,2.9,2025-03-11,2025-03-13
+P219,Product_219,Fenty Beauty,Blush,Brown,Male,Cash,9,1537.35,1.3,2025-11-06,2025-11-10
+P220,Product_220,Maybelline,Mascara,Brown,Male,Cash,1,2595.9,4.9,2025-11-27,2025-12-04
+P221,Product_221,MAC,Lipstick,Pink,Male,Cash,17,1152.26,3.1,2025-11-04,2025-11-10
+P222,Product_222,Maybelline,Concealer,Red,Male,PayPal,16,2107.53,2.1,2025-03-09,2025-03-16
+P223,Product_223,MAC,Blush,Brown,Male,Cash,17,1943.84,3.4,2025-04-17,2025-04-22
+P224,Product_224,Fenty Beauty,Blush,Nude,Female,Cash,10,1893.19,1.1,2025-06-15,2025-06-20
+P225,Product_225,Rare Beauty,Blush,Coral,Male,Credit Card,13,1472.11,4.8,2025-02-21,2025-02-26
+P226,Product_226,Dior,Foundation,Nude,Male,Cash,20,1666.57,3.7,2025-12-31,2026-01-02
+P227,Product_227,Maybelline,Foundation,Pink,Male,PayPal,3,2339.52,1.3,2025-05-07,2025-05-12
+P228,Product_228,Fenty Beauty,Lipstick,Nude,Male,GCash,8,1690.5,4.6,2025-08-03,2025-08-05
+P229,Product_229,Dior,Concealer,Pink,Male,GCash,20,847.49,1.6,2025-10-23,2025-10-28
+P230,Product_230,Rare Beauty,Lipstick,Coral,Male,GCash,13,1103.6,4.2,2025-03-01,2025-03-05
+P231,Product_231,MAC,Mascara,Nude,Female,GCash,6,1109.14,2.9,2025-03-15,2025-03-21
+P232,Product_232,Maybelline,Lipstick,Pink,Female,GCash,19,2137.88,3.1,2025-06-25,2025-06-30
+P233,Product_233,MAC,Blush,Coral,Female,PayPal,11,392.33,4.4,2025-08-02,2025-08-08
+P234,Product_234,Fenty Beauty,Blush,Brown,Male,Cash,11,406.56,1.9,2025-08-26,2025-08-29
+P235,Product_235,Rare Beauty,Concealer,Coral,Male,Credit Card,14,2725.8,1.5,2025-01-28,2025-02-02
+P236,Product_236,Fenty Beauty,Mascara,Nude,Male,PayPal,18,474.73,3.7,2025-01-12,2025-01-17
+P237,Product_237,Maybelline,Mascara,Pink,Female,GCash,3,2118.21,4.4,2025-01-05,2025-01-09
+P238,Product_238,Fenty Beauty,Blush,Nude,Female,Cash,5,602.99,2.3,2025-12-06,2025-12-08
+P239,Product_239,Rare Beauty,Lipstick,Pink,Male,Cash,5,467.39,3.9,2025-01-08,2025-01-12
+P240,Product_240,Fenty Beauty,Lipstick,Brown,Female,Cash,17,2110.37,3.1,2025-08-11,2025-08-14
+P241,Product_241,Dior,Foundation,Coral,Male,Cash,9,1615.5,2.8,2025-12-21,2025-12-26
+P242,Product_242,Fenty Beauty,Foundation,Nude,Male,Cash,2,875.09,1.9,2025-09-03,2025-09-04
+P243,Product_243,Rare Beauty,Mascara,Coral,Male,Credit Card,9,1834.48,2.2,2025-06-01,2025-06-06
+P244,Product_244,Fenty Beauty,Mascara,Coral,Male,Cash,13,2460.2,2.5,2025-01-03,2025-01-07
+P245,Product_245,Fenty Beauty,Lipstick,Brown,Female,PayPal,16,2468.32,4.4,2025-09-17,2025-09-22
+P246,Product_246,Fenty Beauty,Foundation,Coral,Female,Cash,11,2493.41,2.9,2025-01-11,2025-01-13
+P247,Product_247,Fenty Beauty,Concealer,Nude,Female,PayPal,1,2092.32,2.2,2025-05-24,2025-05-25
+P248,Product_248,Maybelline,Lipstick,Nude,Male,Cash,13,1645.51,3.7,2025-04-25,2025-05-01
+P249,Product_249,Fenty Beauty,Blush,Red,Female,Cash,15,2892.01,2.3,2025-08-04,2025-08-11
+P250,Product_250,Fenty Beauty,Concealer,Brown,Female,Cash,2,2108.31,4.2,2025-04-16,2025-04-17
+P251,Product_251,Maybelline,Lipstick,Pink,Female,PayPal,11,2646.39,1.9,2025-02-23,2025-03-01
+P252,Product_252,Fenty Beauty,Lipstick,Coral,Female,Credit Card,8,1197.99,4.7,2025-11-05,2025-11-12
+P253,Product_253,Fenty Beauty,Concealer,Red,Male,PayPal,1,1266.09,1.6,2025-10-11,2025-10-12
+P254,Product_254,Rare Beauty,Lipstick,Coral,Male,PayPal,3,1008.35,3.5,2025-12-03,2025-12-08
+P255,Product_255,Rare Beauty,Lipstick,Coral,Male,GCash,17,903.96,2.6,2025-09-08,2025-09-14
+P256,Product_256,MAC,Mascara,Brown,Male,PayPal,15,1832.47,2.2,2025-08-25,2025-08-30
+P257,Product_257,MAC,Mascara,Nude,Male,Cash,15,2280.09,3.9,2025-07-19,2025-07-26
+P258,Product_258,Dior,Foundation,Red,Male,Credit Card,8,427.03,1.9,2025-03-04,2025-03-09
+P259,Product_259,MAC,Blush,Nude,Male,GCash,15,590.23,3.6,2025-09-24,2025-10-01
+P260,Product_260,Maybelline,Lipstick,Coral,Female,GCash,9,585.23,2.4,2025-05-02,2025-05-07
+P261,Product_261,Fenty Beauty,Lipstick,Nude,Male,GCash,3,634.11,1.9,2025-04-10,2025-04-14
+P262,Product_262,Fenty Beauty,Blush,Brown,Female,Cash,19,2002.55,2.6,2025-09-18,2025-09-22
+P263,Product_263,Fenty Beauty,Mascara,Red,Female,PayPal,17,1413.27,2.3,2025-01-28,2025-02-03
+P264,Product_264,Rare Beauty,Blush,Coral,Female,Credit Card,8,797.39,2.9,2025-12-18,2025-12-23
+P265,Product_265,MAC,Foundation,Brown,Male,PayPal,12,247.13,2.6,2025-01-27,2025-02-03
+P266,Product_266,Dior,Mascara,Pink,Male,PayPal,14,1538.45,3.0,2025-03-05,2025-03-08
+P267,Product_267,Dior,Blush,Coral,Male,GCash,18,458.42,3.7,2025-04-13,2025-04-15
+P268,Product_268,Maybelline,Mascara,Red,Female,PayPal,10,2620.21,3.7,2025-10-11,2025-10-14
+P269,Product_269,MAC,Mascara,Red,Male,PayPal,16,902.98,4.4,2025-11-18,2025-11-24
+P270,Product_270,Dior,Blush,Coral,Male,Cash,17,612.72,1.7,2025-06-07,2025-06-09
+P271,Product_271,MAC,Foundation,Red,Male,Cash,20,1825.42,2.4,2025-09-24,2025-09-28
+P272,Product_272,Dior,Blush,Coral,Female,PayPal,9,1800.87,2.5,2025-06-27,2025-07-04
+P273,Product_273,Dior,Concealer,Coral,Female,Credit Card,16,611.27,3.4,2025-01-01,2025-01-08
+P274,Product_274,MAC,Blush,Red,Male,GCash,10,2970.94,4.1,2025-01-08,2025-01-12
+P275,Product_275,MAC,Mascara,Brown,Male,PayPal,19,2695.67,3.5,2025-03-04,2025-03-11
+P276,Product_276,Maybelline,Blush,Brown,Female,Credit Card,5,2177.51,1.2,2025-06-11,2025-06-14
+P277,Product_277,Maybelline,Foundation,Red,Male,Credit Card,3,1713.13,2.2,2025-10-24,2025-10-27
+P278,Product_278,Dior,Blush,Nude,Male,PayPal,2,1621.03,4.9,2025-05-30,2025-06-03
+P279,Product_279,MAC,Mascara,Nude,Male,Credit Card,13,306.0,2.3,2025-03-13,2025-03-16
+P280,Product_280,Fenty Beauty,Foundation,Brown,Male,Cash,8,1753.59,2.6,2025-03-06,2025-03-08
+P281,Product_281,MAC,Concealer,Brown,Female,PayPal,7,1618.02,3.2,2025-10-26,2025-11-01
+P282,Product_282,Fenty Beauty,Concealer,Red,Male,Cash,3,2734.08,4.9,2025-04-09,2025-04-11
+P283,Product_283,Fenty Beauty,Concealer,Brown,Male,Credit Card,16,604.77,3.8,2025-06-03,2025-06-10
+P284,Product_284,MAC,Mascara,Pink,Female,GCash,4,2202.27,3.8,2025-06-12,2025-06-16
+P285,Product_285,Rare Beauty,Mascara,Brown,Male,PayPal,18,1200.57,2.7,2025-06-12,2025-06-14
+P286,Product_286,Dior,Lipstick,Red,Female,Cash,19,1321.02,1.3,2025-04-16,2025-04-19
+P287,Product_287,Maybelline,Concealer,Nude,Female,Credit Card,5,1504.84,3.1,2025-11-28,2025-12-02
+P288,Product_288,Rare Beauty,Lipstick,Nude,Female,GCash,2,1042.07,4.4,2025-02-26,2025-02-27
+P289,Product_289,Fenty Beauty,Mascara,Red,Female,GCash,12,2947.03,4.6,2025-03-09,2025-03-15
+P290,Product_290,Rare Beauty,Concealer,Coral,Male,Credit Card,14,2886.24,3.8,2025-06-22,2025-06-24
+P291,Product_291,Rare Beauty,Mascara,Coral,Female,Credit Card,2,1951.18,3.5,2025-07-16,2025-07-17
+P292,Product_292,MAC,Mascara,Red,Female,Cash,5,1404.25,1.4,2025-07-17,2025-07-18
+P293,Product_293,Rare Beauty,Mascara,Brown,Female,Credit Card,4,2785.11,4.0,2025-07-30,2025-07-31
+P294,Product_294,Maybelline,Lipstick,Pink,Male,Credit Card,6,852.62,4.6,2025-12-06,2025-12-13
+P295,Product_295,Dior,Mascara,Coral,Female,Credit Card,12,1325.68,2.9,2025-01-27,2025-01-29
+P296,Product_296,Fenty Beauty,Concealer,Pink,Female,Cash,7,2667.07,1.0,2025-06-24,2025-06-30
+P297,Product_297,Maybelline,Mascara,Red,Female,PayPal,6,1316.22,2.4,2025-05-09,2025-05-12
+P298,Product_298,MAC,Lipstick,Pink,Male,GCash,8,2445.31,3.5,2025-02-05,2025-02-11
+P299,Product_299,Maybelline,Blush,Red,Female,Cash,8,669.65,1.3,2025-11-21,2025-11-24
+P300,Product_300,Fenty Beauty,Blush,Nude,Male,GCash,16,486.87,3.2,2025-09-17,2025-09-20
+P301,Product_301,Dior,Concealer,Red,Female,Credit Card,19,1241.58,1.5,2025-02-11,2025-02-12
+P302,Product_302,Dior,Foundation,Coral,Female,Credit Card,6,1744.32,4.6,2025-04-21,2025-04-23
+P303,Product_303,MAC,Mascara,Red,Female,GCash,15,1275.97,1.5,2025-06-07,2025-06-14
+P304,Product_304,MAC,Concealer,Brown,Female,Credit Card,20,1556.51,5.0,2025-10-01,2025-10-05
+P305,Product_305,Dior,Blush,Pink,Female,Cash,11,2444.05,2.0,2025-07-13,2025-07-14
+P306,Product_306,MAC,Blush,Red,Male,Credit Card,5,1502.57,1.6,2025-12-14,2025-12-16
+P307,Product_307,Rare Beauty,Blush,Pink,Male,GCash,6,1156.86,2.0,2025-02-21,2025-02-26
+P308,Product_308,MAC,Lipstick,Nude,Female,Credit Card,18,2873.92,2.2,2025-05-14,2025-05-21
+P309,Product_309,Fenty Beauty,Blush,Red,Male,Cash,1,2124.47,3.6,2025-04-02,2025-04-09
+P310,Product_310,Rare Beauty,Foundation,Coral,Male,PayPal,16,2854.8,2.5,2025-12-29,2025-12-31
+P311,Product_311,Fenty Beauty,Concealer,Nude,Male,PayPal,6,2636.6,3.3,2025-08-17,2025-08-24
+P312,Product_312,Maybelline,Mascara,Red,Female,Credit Card,11,531.73,1.7,2025-11-20,2025-11-22
+P313,Product_313,Dior,Mascara,Red,Female,GCash,11,2340.86,3.2,2025-09-13,2025-09-14
+P314,Product_314,Dior,Blush,Nude,Female,Cash,17,485.47,2.0,2025-04-06,2025-04-09
+P315,Product_315,Maybelline,Foundation,Pink,Male,GCash,13,2444.02,5.0,2025-10-05,2025-10-11
+P316,Product_316,MAC,Concealer,Coral,Female,PayPal,15,1537.58,4.0,2025-09-13,2025-09-18
+P317,Product_317,Fenty Beauty,Lipstick,Brown,Male,GCash,9,1459.36,1.9,2025-10-08,2025-10-12
+P318,Product_318,Fenty Beauty,Concealer,Nude,Female,GCash,20,232.56,2.6,2025-01-16,2025-01-17
+P319,Product_319,MAC,Concealer,Nude,Female,Credit Card,9,2169.05,4.7,2025-05-18,2025-05-25
+P320,Product_320,Rare Beauty,Blush,Coral,Female,Credit Card,7,768.33,3.2,2025-04-19,2025-04-26
+P321,Product_321,MAC,Lipstick,Brown,Male,Cash,3,1540.16,1.1,2025-11-09,2025-11-15
+P322,Product_322,Dior,Concealer,Coral,Male,Cash,15,1238.26,1.1,2025-04-25,2025-04-27
+P323,Product_323,MAC,Lipstick,Nude,Female,PayPal,14,1365.12,3.7,2025-03-29,2025-04-05
+P324,Product_324,Maybelline,Foundation,Brown,Male,GCash,8,2823.59,4.9,2025-06-13,2025-06-17
+P325,Product_325,Rare Beauty,Concealer,Coral,Female,Cash,2,1933.48,1.8,2025-06-08,2025-06-13
+P326,Product_326,Maybelline,Foundation,Red,Female,GCash,20,2204.28,1.2,2025-03-02,2025-03-08
+P327,Product_327,Rare Beauty,Foundation,Coral,Female,GCash,20,299.87,1.3,2025-06-21,2025-06-22
+P328,Product_328,Maybelline,Mascara,Brown,Female,Credit Card,20,2461.87,2.2,2025-05-03,2025-05-07
+P329,Product_329,Fenty Beauty,Blush,Coral,Male,GCash,13,1970.16,3.3,2025-07-11,2025-07-16
+P330,Product_330,Maybelline,Blush,Red,Male,Cash,10,512.97,1.3,2025-08-28,2025-09-03
+P331,Product_331,Fenty Beauty,Lipstick,Brown,Female,Cash,7,1212.89,2.8,2025-03-06,2025-03-07
+P332,Product_332,Maybelline,Mascara,Nude,Male,Cash,4,2610.12,3.7,2025-09-10,2025-09-11
+P333,Product_333,MAC,Mascara,Nude,Female,GCash,14,2571.38,1.7,2025-02-17,2025-02-21
+P334,Product_334,Dior,Mascara,Brown,Male,Cash,14,2481.67,2.8,2025-11-30,2025-12-07
+P335,Product_335,Maybelline,Foundation,Red,Male,PayPal,14,2006.29,1.0,2025-07-06,2025-07-10
+P336,Product_336,MAC,Lipstick,Coral,Female,GCash,7,2012.36,4.9,2025-12-03,2025-12-07
+P337,Product_337,Rare Beauty,Lipstick,Brown,Male,GCash,9,1317.03,3.4,2025-03-07,2025-03-10
+P338,Product_338,Maybelline,Lipstick,Nude,Female,Cash,16,511.3,2.9,2025-08-18,2025-08-22
+P339,Product_339,Rare Beauty,Mascara,Coral,Male,Credit Card,17,1730.66,2.1,2025-06-22,2025-06-25
+P340,Product_340,MAC,Lipstick,Red,Male,PayPal,16,2237.9,1.4,2025-05-08,2025-05-14
+P341,Product_341,MAC,Lipstick,Red,Male,GCash,5,606.61,2.3,2025-11-06,2025-11-07
+P342,Product_342,Rare Beauty,Mascara,Pink,Male,PayPal,1,2379.39,2.4,2025-01-21,2025-01-22
+P343,Product_343,MAC,Foundation,Red,Male,Credit Card,2,1645.87,1.4,2025-09-10,2025-09-12
+P344,Product_344,Rare Beauty,Concealer,Brown,Female,Cash,9,2851.98,2.6,2025-03-08,2025-03-11
+P345,Product_345,Dior,Lipstick,Pink,Male,Cash,12,1335.65,2.8,2025-03-26,2025-04-02
+P346,Product_346,MAC,Concealer,Nude,Male,PayPal,20,2099.42,3.9,2025-04-21,2025-04-23
+P347,Product_347,MAC,Lipstick,Red,Male,Credit Card,9,796.95,1.8,2025-03-03,2025-03-06
+P348,Product_348,Fenty Beauty,Blush,Red,Female,Credit Card,14,724.95,2.4,2025-12-26,2026-01-02
+P349,Product_349,MAC,Mascara,Brown,Female,Cash,9,1662.3,4.1,2025-11-16,2025-11-21
+P350,Product_350,Rare Beauty,Blush,Red,Male,Credit Card,17,1144.03,1.6,2025-07-12,2025-07-16
+P351,Product_351,Rare Beauty,Blush,Pink,Female,PayPal,12,1222.0,3.8,2025-04-02,2025-04-06
+P352,Product_352,Fenty Beauty,Blush,Pink,Female,Cash,10,2715.2,4.0,2025-06-02,2025-06-09
+P353,Product_353,MAC,Concealer,Red,Male,Credit Card,7,1425.87,2.9,2025-12-30,2025-12-31
+P354,Product_354,MAC,Blush,Nude,Male,GCash,16,590.17,4.8,2025-06-11,2025-06-14
+P355,Product_355,MAC,Lipstick,Red,Female,Cash,13,1024.93,4.2,2025-02-02,2025-02-06
+P356,Product_356,Maybelline,Concealer,Coral,Male,Cash,14,345.37,2.4,2025-05-14,2025-05-20
+P357,Product_357,Fenty Beauty,Lipstick,Brown,Female,GCash,10,448.47,3.6,2025-08-30,2025-09-06
+P358,Product_358,Fenty Beauty,Concealer,Brown,Male,GCash,12,2542.61,3.0,2025-04-21,2025-04-25
+P359,Product_359,Fenty Beauty,Foundation,Coral,Female,Cash,9,393.9,4.3,2025-02-06,2025-02-11
+P360,Product_360,Dior,Blush,Coral,Male,Cash,19,1306.33,2.2,2025-07-28,2025-08-04
+P361,Product_361,Rare Beauty,Blush,Brown,Male,GCash,5,537.13,1.3,2025-07-05,2025-07-11
+P362,Product_362,Fenty Beauty,Foundation,Nude,Female,GCash,17,2311.0,2.6,2025-12-25,2025-12-30
+P363,Product_363,MAC,Blush,Pink,Male,Credit Card,20,680.12,4.2,2025-09-17,2025-09-21
+P364,Product_364,Fenty Beauty,Concealer,Brown,Male,GCash,3,1262.03,3.6,2025-01-14,2025-01-19
+P365,Product_365,Rare Beauty,Concealer,Coral,Male,Credit Card,6,379.21,1.7,2025-10-31,2025-11-03
+P366,Product_366,MAC,Concealer,Nude,Female,Cash,3,639.65,2.0,2025-04-02,2025-04-07
+P367,Product_367,Dior,Concealer,Red,Male,Credit Card,1,1340.04,3.9,2025-08-05,2025-08-09
+P368,Product_368,Maybelline,Blush,Coral,Female,PayPal,19,263.78,2.7,2025-10-02,2025-10-06
+P369,Product_369,Maybelline,Blush,Pink,Male,PayPal,19,1883.46,2.7,2025-07-20,2025-07-27
+P370,Product_370,MAC,Mascara,Pink,Female,GCash,4,1590.51,3.1,2025-01-26,2025-01-30
+P371,Product_371,Rare Beauty,Lipstick,Brown,Female,GCash,13,2884.14,2.6,2025-03-26,2025-03-28
+P372,Product_372,MAC,Concealer,Brown,Female,Cash,9,2006.85,3.6,2025-03-17,2025-03-22
+P373,Product_373,Maybelline,Foundation,Pink,Female,GCash,9,1139.62,1.7,2025-12-03,2025-12-10
+P374,Product_374,Fenty Beauty,Lipstick,Coral,Male,Cash,13,1492.62,2.0,2025-05-02,2025-05-08
+P375,Product_375,MAC,Foundation,Nude,Female,GCash,2,876.78,1.4,2025-01-30,2025-02-05
+P376,Product_376,Maybelline,Lipstick,Pink,Female,Credit Card,8,813.68,3.2,2025-09-14,2025-09-18
+P377,Product_377,Maybelline,Foundation,Pink,Female,Cash,16,1120.9,1.5,2025-05-31,2025-06-02
+P378,Product_378,Fenty Beauty,Blush,Red,Female,PayPal,5,2214.53,2.5,2025-08-25,2025-08-29
+P379,Product_379,Rare Beauty,Concealer,Nude,Female,Credit Card,8,2858.98,1.4,2025-10-14,2025-10-16
+P380,Product_380,Maybelline,Foundation,Brown,Female,Credit Card,18,2491.33,4.4,2025-03-23,2025-03-25
+P381,Product_381,Fenty Beauty,Mascara,Coral,Female,PayPal,12,1182.63,1.8,2025-01-30,2025-01-31
+P382,Product_382,Dior,Foundation,Red,Male,GCash,18,1248.92,3.6,2025-03-02,2025-03-06
+P383,Product_383,MAC,Blush,Nude,Male,Cash,2,966.27,1.1,2025-08-25,2025-08-29
+P384,Product_384,Dior,Mascara,Nude,Female,Credit Card,16,1189.2,3.5,2025-10-28,2025-11-04
+P385,Product_385,Dior,Mascara,Brown,Male,PayPal,20,597.48,3.0,2025-08-13,2025-08-19
+P386,Product_386,MAC,Blush,Nude,Female,GCash,6,998.2,4.6,2025-06-06,2025-06-08
+P387,Product_387,Fenty Beauty,Foundation,Brown,Female,PayPal,4,631.54,1.3,2025-03-07,2025-03-08
+P388,Product_388,Dior,Concealer,Pink,Male,Cash,18,2614.5,3.5,2025-08-21,2025-08-24
+P389,Product_389,Maybelline,Foundation,Red,Female,GCash,8,2486.5,4.0,2025-01-16,2025-01-22
+P390,Product_390,Rare Beauty,Foundation,Red,Male,GCash,3,1936.82,3.6,2025-02-27,2025-03-06
+P391,Product_391,Rare Beauty,Lipstick,Nude,Male,GCash,9,559.17,3.7,2025-06-13,2025-06-15
+P392,Product_392,MAC,Concealer,Brown,Female,Credit Card,3,2741.14,2.4,2025-03-01,2025-03-03
+P393,Product_393,MAC,Concealer,Brown,Female,GCash,7,2732.11,4.1,2025-09-08,2025-09-14
+P394,Product_394,Rare Beauty,Lipstick,Pink,Female,GCash,7,1782.37,1.6,2025-11-26,2025-12-02
+P395,Product_395,Fenty Beauty,Lipstick,Pink,Male,Cash,1,1139.95,4.3,2025-03-15,2025-03-19
+P396,Product_396,Maybelline,Lipstick,Red,Female,Credit Card,14,1986.37,1.8,2025-07-26,2025-07-29
+P397,Product_397,Rare Beauty,Mascara,Nude,Male,GCash,20,875.48,4.6,2025-01-19,2025-01-25
+P398,Product_398,Fenty Beauty,Concealer,Brown,Female,PayPal,17,2653.15,2.4,2025-09-14,2025-09-15
+P399,Product_399,Rare Beauty,Mascara,Pink,Female,Cash,12,1472.39,4.4,2025-06-05,2025-06-11
+P400,Product_400,Dior,Blush,Brown,Female,GCash,9,2478.43,4.3,2025-03-13,2025-03-14
+P401,Product_401,MAC,Foundation,Nude,Male,PayPal,14,1912.64,1.8,2025-05-10,2025-05-11
+P402,Product_402,Maybelline,Blush,Brown,Male,GCash,6,927.88,1.5,2025-01-05,2025-01-06
+P403,Product_403,Dior,Lipstick,Red,Female,Credit Card,2,2035.07,3.5,2025-08-15,2025-08-22
+P404,Product_404,Maybelline,Blush,Brown,Female,Cash,5,1046.94,3.1,2025-08-04,2025-08-06
+P405,Product_405,Maybelline,Blush,Red,Male,PayPal,7,707.67,1.9,2025-01-08,2025-01-11
+P406,Product_406,MAC,Blush,Pink,Female,PayPal,15,2638.22,4.1,2025-11-13,2025-11-17
+P407,Product_407,MAC,Lipstick,Nude,Female,Credit Card,16,2757.87,1.7,2025-06-29,2025-07-03
+P408,Product_408,Fenty Beauty,Lipstick,Red,Female,Credit Card,20,2153.46,2.0,2025-04-16,2025-04-23
+P409,Product_409,Rare Beauty,Blush,Nude,Male,Credit Card,10,665.2,2.7,2025-11-23,2025-11-27
+P410,Product_410,Maybelline,Foundation,Pink,Male,GCash,4,2393.27,2.5,2025-09-20,2025-09-25
+P411,Product_411,Fenty Beauty,Lipstick,Coral,Female,GCash,19,673.96,4.2,2025-06-12,2025-06-16
+P412,Product_412,Rare Beauty,Blush,Red,Female,Cash,20,2288.92,1.1,2025-04-21,2025-04-28
+P413,Product_413,MAC,Lipstick,Red,Female,Credit Card,4,414.12,4.8,2025-12-22,2025-12-26
+P414,Product_414,Rare Beauty,Lipstick,Pink,Female,GCash,12,2839.9,2.4,2025-11-18,2025-11-22
+P415,Product_415,Fenty Beauty,Concealer,Coral,Female,Credit Card,19,1354.37,4.5,2025-12-27,2025-12-29
+P416,Product_416,Dior,Mascara,Brown,Male,Credit Card,13,1606.66,2.5,2025-01-30,2025-02-04
+P417,Product_417,Fenty Beauty,Blush,Brown,Female,GCash,8,293.84,3.8,2025-02-02,2025-02-07
+P418,Product_418,Fenty Beauty,Lipstick,Coral,Male,PayPal,8,2545.27,3.1,2025-01-31,2025-02-01
+P419,Product_419,Rare Beauty,Foundation,Coral,Female,Cash,1,2049.0,1.3,2025-09-19,2025-09-22
+P420,Product_420,Rare Beauty,Concealer,Coral,Female,Credit Card,20,614.07,2.0,2025-01-07,2025-01-09
+P421,Product_421,Fenty Beauty,Blush,Brown,Male,Credit Card,4,659.55,4.7,2025-07-30,2025-08-02
+P422,Product_422,Rare Beauty,Blush,Nude,Female,PayPal,18,2864.11,4.9,2025-04-23,2025-04-26
+P423,Product_423,Dior,Mascara,Nude,Female,GCash,19,2386.25,1.4,2025-03-19,2025-03-21
+P424,Product_424,Rare Beauty,Lipstick,Coral,Female,Cash,4,1641.77,1.8,2025-11-27,2025-11-28
+P425,Product_425,Fenty Beauty,Blush,Brown,Female,GCash,5,2488.48,2.5,2025-01-11,2025-01-12
+P426,Product_426,MAC,Mascara,Pink,Female,GCash,2,1101.88,2.6,2025-06-04,2025-06-07
+P427,Product_427,MAC,Concealer,Red,Male,PayPal,12,2518.34,2.4,2025-11-12,2025-11-19
+P428,Product_428,Rare Beauty,Lipstick,Coral,Male,Credit Card,11,2847.49,2.5,2025-01-23,2025-01-30
+P429,Product_429,Rare Beauty,Mascara,Coral,Female,Credit Card,11,1758.83,4.1,2025-09-30,2025-10-02
+P430,Product_430,Maybelline,Foundation,Coral,Male,Cash,14,823.16,1.3,2025-12-27,2025-12-31
+P431,Product_431,Maybelline,Blush,Red,Male,Credit Card,9,1800.4,3.0,2025-01-24,2025-01-26
+P432,Product_432,Rare Beauty,Mascara,Nude,Female,Credit Card,2,1629.36,2.4,2025-04-25,2025-04-29
+P433,Product_433,Dior,Blush,Pink,Female,GCash,12,607.38,1.7,2025-05-07,2025-05-09
+P434,Product_434,Rare Beauty,Concealer,Red,Male,Cash,19,1102.82,2.2,2025-07-12,2025-07-13
+P435,Product_435,Rare Beauty,Lipstick,Brown,Male,GCash,10,1134.76,2.5,2025-12-13,2025-12-14
+P436,Product_436,Rare Beauty,Concealer,Brown,Male,Cash,13,1476.35,5.0,2025-06-13,2025-06-16
+P437,Product_437,Dior,Mascara,Red,Female,GCash,6,2585.05,2.8,2025-03-19,2025-03-23
+P438,Product_438,MAC,Foundation,Coral,Male,Cash,10,2503.76,3.6,2025-09-20,2025-09-21
+P439,Product_439,MAC,Mascara,Red,Male,GCash,17,339.97,1.9,2025-08-30,2025-09-04
+P440,Product_440,Maybelline,Lipstick,Nude,Female,PayPal,2,783.73,1.7,2025-08-13,2025-08-17
+P441,Product_441,Rare Beauty,Mascara,Nude,Female,Cash,3,1731.1,4.9,2025-02-14,2025-02-21
+P442,Product_442,Fenty Beauty,Concealer,Nude,Female,Cash,13,1106.99,2.9,2025-04-20,2025-04-21
+P443,Product_443,MAC,Foundation,Coral,Female,GCash,17,969.74,2.3,2025-12-18,2025-12-25
+P444,Product_444,Maybelline,Mascara,Brown,Female,GCash,20,1790.6,2.0,2025-06-05,2025-06-07
+P445,Product_445,Fenty Beauty,Foundation,Brown,Male,Credit Card,9,2667.48,4.5,2025-12-24,2025-12-31
+P446,Product_446,Fenty Beauty,Foundation,Coral,Female,Cash,14,2254.55,4.8,2025-06-02,2025-06-09
+P447,Product_447,Maybelline,Concealer,Nude,Female,Cash,8,804.24,4.3,2025-12-13,2025-12-15
+P448,Product_448,Dior,Blush,Nude,Male,PayPal,5,1657.83,3.1,2025-12-25,2025-12-26
+P449,Product_449,Rare Beauty,Blush,Red,Male,Cash,19,1092.62,4.3,2025-02-01,2025-02-02
+P450,Product_450,Maybelline,Mascara,Red,Male,GCash,6,622.24,1.3,2025-05-24,2025-05-31
+P451,Product_451,MAC,Blush,Coral,Female,GCash,7,1320.43,1.8,2025-10-27,2025-10-28
+P452,Product_452,Rare Beauty,Foundation,Coral,Male,PayPal,19,2014.24,2.7,2025-12-08,2025-12-11
+P453,Product_453,MAC,Mascara,Pink,Male,PayPal,5,2597.63,2.3,2025-04-13,2025-04-14
+P454,Product_454,Rare Beauty,Foundation,Nude,Female,PayPal,6,1211.66,3.8,2025-09-13,2025-09-19
+P455,Product_455,Rare Beauty,Mascara,Red,Female,PayPal,2,2297.66,4.7,2025-07-20,2025-07-25
+P456,Product_456,Dior,Foundation,Red,Female,GCash,1,1696.72,4.4,2025-02-10,2025-02-12
+P457,Product_457,Dior,Mascara,Nude,Male,Credit Card,8,1858.33,2.0,2025-12-15,2025-12-17
+P458,Product_458,MAC,Concealer,Red,Male,PayPal,10,1693.16,2.8,2025-06-27,2025-06-30
+P459,Product_459,Maybelline,Concealer,Nude,Male,Cash,3,1313.55,1.9,2025-09-25,2025-09-27
+P460,Product_460,Fenty Beauty,Foundation,Nude,Male,Credit Card,19,773.72,3.7,2025-06-26,2025-06-27
+P461,Product_461,Dior,Mascara,Red,Male,Cash,7,2334.83,1.3,2025-03-19,2025-03-22
+P462,Product_462,Dior,Mascara,Pink,Female,Credit Card,20,2429.09,2.6,2025-09-01,2025-09-05
+P463,Product_463,MAC,Concealer,Brown,Female,Credit Card,20,548.26,2.7,2025-09-02,2025-09-03
+P464,Product_464,Maybelline,Concealer,Brown,Female,Credit Card,6,2806.8,3.9,2025-12-20,2025-12-27
+P465,Product_465,Dior,Blush,Pink,Male,Credit Card,20,2789.58,4.6,2025-06-16,2025-06-22
+P466,Product_466,MAC,Concealer,Pink,Female,GCash,3,2920.8,2.9,2025-01-29,2025-01-30
+P467,Product_467,Dior,Foundation,Pink,Female,GCash,15,2192.84,1.9,2025-02-09,2025-02-10
+P468,Product_468,Fenty Beauty,Concealer,Red,Male,Cash,10,746.87,1.9,2025-06-13,2025-06-20
+P469,Product_469,MAC,Concealer,Brown,Male,Cash,11,442.98,3.2,2025-08-05,2025-08-11
+P470,Product_470,Rare Beauty,Blush,Nude,Female,PayPal,19,466.38,3.7,2025-02-26,2025-03-04
+P471,Product_471,Rare Beauty,Lipstick,Red,Male,Cash,14,1504.5,4.4,2025-12-26,2025-12-28
+P472,Product_472,Fenty Beauty,Foundation,Brown,Male,Cash,14,383.79,4.0,2025-12-02,2025-12-06
+P473,Product_473,Maybelline,Foundation,Red,Male,Cash,8,603.7,2.9,2025-07-27,2025-08-03
+P474,Product_474,Fenty Beauty,Blush,Red,Male,PayPal,8,1943.94,2.1,2025-11-19,2025-11-26
+P475,Product_475,MAC,Lipstick,Nude,Female,Credit Card,17,2559.37,4.9,2025-09-06,2025-09-12
+P476,Product_476,Fenty Beauty,Lipstick,Pink,Female,Credit Card,1,1124.96,4.0,2025-04-05,2025-04-07
+P477,Product_477,Maybelline,Blush,Pink,Female,Cash,7,2252.53,4.0,2025-12-23,2025-12-27
+P478,Product_478,Dior,Blush,Coral,Male,Cash,12,2892.84,1.6,2025-09-02,2025-09-07
+P479,Product_479,Fenty Beauty,Lipstick,Coral,Male,Credit Card,1,345.23,2.0,2025-02-05,2025-02-06
+P480,Product_480,Dior,Concealer,Brown,Female,Cash,5,2576.32,1.8,2025-04-25,2025-04-28
+P481,Product_481,MAC,Mascara,Pink,Male,GCash,15,1450.91,1.9,2025-05-01,2025-05-08
+P482,Product_482,MAC,Blush,Brown,Male,Cash,2,1244.18,2.8,2025-09-22,2025-09-23
+P483,Product_483,Rare Beauty,Mascara,Nude,Male,Credit Card,5,2584.83,2.2,2025-07-06,2025-07-11
+P484,Product_484,Maybelline,Mascara,Pink,Female,PayPal,3,2158.65,5.0,2025-06-06,2025-06-09
+P485,Product_485,Maybelline,Concealer,Pink,Female,Cash,7,2495.04,2.0,2025-05-26,2025-06-02
+P486,Product_486,MAC,Lipstick,Nude,Female,PayPal,7,357.69,2.5,2025-08-05,2025-08-11
+P487,Product_487,Rare Beauty,Lipstick,Red,Female,GCash,15,541.14,1.6,2025-05-16,2025-05-17
+P488,Product_488,Maybelline,Lipstick,Brown,Male,Cash,2,2826.15,4.5,2025-03-14,2025-03-18
+P489,Product_489,Dior,Lipstick,Coral,Female,PayPal,5,520.52,2.3,2025-01-10,2025-01-12
+P490,Product_490,Fenty Beauty,Blush,Nude,Female,Cash,9,1633.94,3.8,2025-06-26,2025-07-03
+P491,Product_491,Rare Beauty,Foundation,Red,Female,PayPal,16,2582.65,3.9,2025-05-30,2025-06-05
+P492,Product_492,MAC,Blush,Brown,Male,Cash,6,1917.95,3.0,2025-10-22,2025-10-24
+P493,Product_493,MAC,Blush,Nude,Female,GCash,3,377.21,4.6,2025-05-08,2025-05-12
+P494,Product_494,Maybelline,Lipstick,Nude,Female,GCash,3,2422.01,4.6,2025-07-16,2025-07-19
+P495,Product_495,Dior,Mascara,Red,Female,Credit Card,2,2942.47,2.9,2025-10-05,2025-10-08
+P496,Product_496,Maybelline,Mascara,Red,Male,GCash,5,1330.86,3.1,2025-12-14,2025-12-17
+P497,Product_497,MAC,Blush,Red,Male,Credit Card,13,1449.23,3.3,2025-06-27,2025-07-04
+P498,Product_498,Dior,Lipstick,Brown,Female,Credit Card,10,1274.02,3.5,2025-09-16,2025-09-17
+P499,Product_499,Dior,Blush,Pink,Male,PayPal,19,1036.92,1.7,2025-12-08,2025-12-13
+P500,Product_500,Fenty Beauty,Lipstick,Nude,Female,Cash,2,2152.75,1.6,2025-02-16,2025-02-17
+P501,Product_501,MAC,Concealer,Red,Female,Credit Card,18,2238.82,3.4,2025-09-09,2025-09-11
+P502,Product_502,Maybelline,Concealer,Brown,Male,Cash,20,997.04,4.1,2025-04-07,2025-04-10
+P503,Product_503,Fenty Beauty,Concealer,Pink,Male,Credit Card,19,2461.96,4.2,2025-04-12,2025-04-13
+P504,Product_504,MAC,Foundation,Pink,Male,Cash,15,311.97,3.6,2025-11-04,2025-11-11
+P505,Product_505,Maybelline,Mascara,Red,Male,PayPal,7,2762.24,1.2,2025-02-23,2025-02-24
+P506,Product_506,Maybelline,Blush,Red,Male,GCash,15,1112.75,2.6,2025-02-10,2025-02-16
+P507,Product_507,Dior,Blush,Nude,Male,GCash,9,1938.25,1.9,2025-11-08,2025-11-13
+P508,Product_508,Dior,Blush,Pink,Male,PayPal,15,2814.93,2.6,2025-02-23,2025-02-24
+P509,Product_509,Dior,Lipstick,Pink,Female,PayPal,7,2874.56,3.2,2025-03-24,2025-03-31
+P510,Product_510,Dior,Concealer,Pink,Female,Credit Card,20,1501.76,3.3,2025-10-07,2025-10-10
+P511,Product_511,Rare Beauty,Foundation,Red,Female,Credit Card,10,1118.95,4.6,2025-08-14,2025-08-17
+P512,Product_512,Rare Beauty,Blush,Red,Male,Cash,17,2407.48,3.6,2025-08-25,2025-08-30
+P513,Product_513,Fenty Beauty,Blush,Brown,Male,Cash,15,1604.11,2.8,2025-11-24,2025-11-27
+P514,Product_514,Maybelline,Concealer,Pink,Male,GCash,14,1097.48,1.1,2025-07-15,2025-07-21
+P515,Product_515,Maybelline,Blush,Pink,Male,PayPal,18,1726.11,1.7,2025-03-28,2025-03-30
+P516,Product_516,Fenty Beauty,Concealer,Coral,Female,PayPal,10,364.99,4.3,2025-06-21,2025-06-23
+P517,Product_517,Maybelline,Blush,Coral,Female,Cash,5,639.34,1.6,2025-10-29,2025-10-30
+P518,Product_518,Maybelline,Mascara,Brown,Female,PayPal,16,821.47,4.8,2025-02-14,2025-02-16
+P519,Product_519,Maybelline,Mascara,Brown,Male,PayPal,20,1277.37,1.1,2025-04-15,2025-04-21
+P520,Product_520,MAC,Concealer,Brown,Female,GCash,5,2177.93,1.2,2025-08-06,2025-08-11
+P521,Product_521,Dior,Foundation,Pink,Female,Cash,15,627.27,4.6,2025-01-05,2025-01-10
+P522,Product_522,Rare Beauty,Lipstick,Nude,Male,Cash,9,1020.59,1.3,2025-03-05,2025-03-06
+P523,Product_523,Fenty Beauty,Concealer,Pink,Male,GCash,3,2498.5,1.2,2025-06-01,2025-06-07
+P524,Product_524,MAC,Foundation,Coral,Male,GCash,3,392.41,3.0,2025-02-04,2025-02-05
+P525,Product_525,Maybelline,Foundation,Coral,Male,GCash,10,297.09,2.0,2025-07-14,2025-07-17
+P526,Product_526,Maybelline,Foundation,Brown,Female,Credit Card,1,2936.87,3.2,2025-08-30,2025-09-03
+P527,Product_527,Dior,Mascara,Pink,Male,GCash,15,2129.44,4.9,2025-09-27,2025-09-28
+P528,Product_528,Rare Beauty,Blush,Nude,Female,Cash,19,2623.02,3.4,2025-03-14,2025-03-15
+P529,Product_529,Fenty Beauty,Mascara,Red,Male,PayPal,9,2258.2,2.7,2025-08-11,2025-08-16
+P530,Product_530,Dior,Lipstick,Brown,Female,PayPal,4,2469.89,3.7,2025-03-11,2025-03-18
+P531,Product_531,MAC,Blush,Brown,Female,PayPal,9,1629.31,3.6,2025-06-23,2025-06-28
+P532,Product_532,Rare Beauty,Concealer,Pink,Female,Credit Card,20,1042.45,4.2,2025-02-10,2025-02-13
+P533,Product_533,Fenty Beauty,Concealer,Nude,Male,Cash,4,2967.16,3.4,2025-01-13,2025-01-14
+P534,Product_534,MAC,Blush,Pink,Male,Cash,2,2730.57,2.2,2025-08-23,2025-08-25
+P535,Product_535,MAC,Mascara,Red,Female,PayPal,3,2241.37,3.1,2025-10-27,2025-10-31
+P536,Product_536,Rare Beauty,Lipstick,Nude,Female,Credit Card,13,2944.32,4.2,2025-05-18,2025-05-21
+P537,Product_537,MAC,Mascara,Coral,Female,GCash,10,1230.76,1.1,2025-03-14,2025-03-15
+P538,Product_538,MAC,Lipstick,Brown,Male,Credit Card,11,2301.72,1.6,2025-06-09,2025-06-13
+P539,Product_539,Fenty Beauty,Blush,Red,Male,Cash,16,630.23,3.4,2025-12-24,2025-12-27
+P540,Product_540,Dior,Mascara,Red,Female,PayPal,15,2003.86,2.1,2025-12-23,2025-12-28
+P541,Product_541,Fenty Beauty,Lipstick,Red,Female,Credit Card,18,1562.49,1.6,2025-11-12,2025-11-16
+P542,Product_542,Maybelline,Blush,Brown,Female,GCash,5,1449.56,2.3,2025-12-05,2025-12-11
+P543,Product_543,Maybelline,Lipstick,Red,Male,Credit Card,2,1337.23,2.5,2025-01-20,2025-01-23
+P544,Product_544,Dior,Blush,Brown,Female,PayPal,11,2012.88,4.5,2025-07-03,2025-07-05
+P545,Product_545,MAC,Mascara,Red,Male,GCash,19,963.39,1.9,2025-01-11,2025-01-18
+P546,Product_546,Rare Beauty,Foundation,Brown,Female,Credit Card,17,2464.89,4.4,2025-12-16,2025-12-22
+P547,Product_547,Rare Beauty,Concealer,Coral,Female,Cash,4,1656.33,1.6,2025-11-30,2025-12-04
+P548,Product_548,Fenty Beauty,Foundation,Nude,Male,GCash,16,1182.86,2.4,2025-08-23,2025-08-30
+P549,Product_549,MAC,Lipstick,Nude,Male,PayPal,5,659.24,1.6,2025-01-12,2025-01-17
+P550,Product_550,Rare Beauty,Foundation,Pink,Male,GCash,14,2815.7,3.4,2025-01-05,2025-01-06
+P551,Product_551,Rare Beauty,Concealer,Brown,Male,PayPal,8,469.08,2.0,2025-04-23,2025-04-24
+P552,Product_552,Fenty Beauty,Mascara,Coral,Male,Credit Card,5,323.57,2.6,2025-09-09,2025-09-16
+P553,Product_553,Rare Beauty,Foundation,Brown,Female,Cash,10,1258.6,3.2,2025-04-26,2025-05-02
+P554,Product_554,Fenty Beauty,Lipstick,Brown,Male,PayPal,6,1341.37,1.1,2025-05-24,2025-05-26
+P555,Product_555,Dior,Mascara,Red,Female,GCash,12,2189.07,2.0,2025-11-22,2025-11-28
+P556,Product_556,MAC,Lipstick,Pink,Male,PayPal,12,2881.79,4.2,2025-05-20,2025-05-22
+P557,Product_557,Dior,Lipstick,Brown,Male,Cash,11,761.89,3.7,2025-10-05,2025-10-07
+P558,Product_558,Maybelline,Blush,Coral,Female,Cash,1,1782.32,1.5,2025-05-03,2025-05-10
+P559,Product_559,Rare Beauty,Concealer,Red,Male,PayPal,3,2889.75,1.4,2025-12-31,2026-01-05
+P560,Product_560,Fenty Beauty,Mascara,Coral,Female,PayPal,7,2148.54,2.9,2025-05-08,2025-05-11
+P561,Product_561,Maybelline,Mascara,Nude,Male,GCash,18,884.33,2.3,2025-03-26,2025-03-31
+P562,Product_562,Maybelline,Blush,Coral,Female,Cash,17,2283.45,1.5,2025-05-25,2025-05-28
+P563,Product_563,MAC,Foundation,Red,Female,GCash,12,852.98,3.5,2025-10-07,2025-10-08
+P564,Product_564,Rare Beauty,Blush,Pink,Male,Credit Card,9,1159.36,4.3,2025-10-06,2025-10-09
+P565,Product_565,Maybelline,Foundation,Pink,Male,Cash,2,774.71,4.4,2025-03-12,2025-03-13
+P566,Product_566,MAC,Concealer,Coral,Male,Cash,11,2686.65,1.5,2025-11-24,2025-11-30
+P567,Product_567,Rare Beauty,Blush,Nude,Female,Credit Card,17,851.25,4.7,2025-12-08,2025-12-13
+P568,Product_568,MAC,Blush,Red,Female,Credit Card,13,1452.98,1.5,2025-01-24,2025-01-31
+P569,Product_569,Rare Beauty,Mascara,Nude,Male,GCash,6,2377.63,3.7,2025-08-24,2025-08-31
+P570,Product_570,MAC,Blush,Pink,Female,GCash,9,1762.16,1.2,2025-01-31,2025-02-06
+P571,Product_571,Rare Beauty,Concealer,Brown,Female,Cash,1,2295.35,3.8,2025-05-14,2025-05-16
+P572,Product_572,Maybelline,Blush,Coral,Male,Cash,8,1856.19,4.4,2025-06-02,2025-06-09
+P573,Product_573,MAC,Foundation,Brown,Female,PayPal,9,1670.01,3.9,2025-02-02,2025-02-08
+P574,Product_574,Rare Beauty,Foundation,Nude,Female,Credit Card,14,2926.98,2.9,2025-04-07,2025-04-13
+P575,Product_575,Fenty Beauty,Lipstick,Brown,Male,PayPal,16,997.95,3.7,2025-06-24,2025-06-26
+P576,Product_576,Maybelline,Foundation,Brown,Female,GCash,5,1612.57,2.3,2025-01-19,2025-01-23
+P577,Product_577,MAC,Lipstick,Pink,Male,Credit Card,9,721.52,3.4,2025-12-05,2025-12-10
+P578,Product_578,Rare Beauty,Mascara,Pink,Female,Cash,19,1401.11,3.4,2025-10-23,2025-10-26
+P579,Product_579,Dior,Foundation,Brown,Male,GCash,17,588.12,1.2,2025-11-17,2025-11-22
+P580,Product_580,Maybelline,Mascara,Red,Male,GCash,19,1321.49,4.7,2025-11-16,2025-11-20
+P581,Product_581,Dior,Lipstick,Brown,Male,Cash,18,1626.76,4.2,2025-03-05,2025-03-06
+P582,Product_582,Rare Beauty,Lipstick,Brown,Female,PayPal,10,1704.41,2.6,2025-11-10,2025-11-11
+P583,Product_583,MAC,Foundation,Brown,Male,Credit Card,5,2765.15,2.2,2025-06-18,2025-06-23
+P584,Product_584,Dior,Concealer,Red,Female,GCash,2,606.19,1.1,2025-07-03,2025-07-08
+P585,Product_585,Fenty Beauty,Foundation,Nude,Female,Cash,8,949.43,3.4,2025-06-10,2025-06-12
+P586,Product_586,Rare Beauty,Mascara,Brown,Female,PayPal,5,1940.73,4.5,2025-09-02,2025-09-05
+P587,Product_587,Fenty Beauty,Foundation,Pink,Female,Credit Card,9,1364.25,2.4,2025-09-03,2025-09-05
+P588,Product_588,Rare Beauty,Foundation,Coral,Male,GCash,7,1624.79,2.1,2025-02-13,2025-02-16
+P589,Product_589,Maybelline,Blush,Coral,Male,GCash,4,1792.64,1.3,2025-12-06,2025-12-07
+P590,Product_590,MAC,Concealer,Coral,Female,PayPal,20,475.49,1.7,2025-01-15,2025-01-21
+P591,Product_591,Dior,Blush,Nude,Male,Cash,3,1033.82,4.3,2025-10-18,2025-10-24
+P592,Product_592,Dior,Concealer,Nude,Male,Cash,11,1559.41,4.9,2025-07-25,2025-07-31
+P593,Product_593,Rare Beauty,Concealer,Coral,Female,Cash,11,688.01,2.6,2025-11-09,2025-11-11
+P594,Product_594,Rare Beauty,Lipstick,Brown,Female,Cash,4,2276.55,3.6,2025-12-07,2025-12-09
+P595,Product_595,Fenty Beauty,Concealer,Brown,Female,PayPal,20,775.91,4.2,2025-12-12,2025-12-19
+P596,Product_596,MAC,Mascara,Nude,Female,PayPal,20,250.17,2.5,2025-03-14,2025-03-20
+P597,Product_597,Rare Beauty,Mascara,Nude,Male,Credit Card,3,1839.73,2.6,2025-04-18,2025-04-19
+P598,Product_598,Fenty Beauty,Lipstick,Red,Female,Credit Card,5,2496.38,2.0,2025-04-09,2025-04-10
+P599,Product_599,Dior,Foundation,Pink,Male,Cash,12,919.99,5.0,2025-06-16,2025-06-23
+P600,Product_600,Rare Beauty,Lipstick,Red,Male,GCash,10,1482.08,1.3,2025-12-26,2026-01-01
+P601,Product_601,Rare Beauty,Blush,Red,Female,PayPal,1,243.02,2.5,2025-10-03,2025-10-08
+P602,Product_602,Dior,Concealer,Red,Male,Credit Card,12,2233.56,2.2,2025-04-08,2025-04-15
+P603,Product_603,Rare Beauty,Mascara,Nude,Female,Cash,12,1783.78,4.9,2025-10-09,2025-10-12
+P604,Product_604,Rare Beauty,Mascara,Coral,Male,PayPal,11,1784.78,4.5,2025-11-27,2025-11-29
+P605,Product_605,Fenty Beauty,Blush,Brown,Female,Cash,15,1913.07,4.2,2025-03-13,2025-03-14
+P606,Product_606,Dior,Lipstick,Coral,Female,PayPal,15,1804.12,2.1,2025-10-08,2025-10-10
+P607,Product_607,Rare Beauty,Mascara,Nude,Male,GCash,18,2239.52,2.5,2025-10-17,2025-10-23
+P608,Product_608,Fenty Beauty,Mascara,Pink,Male,GCash,9,1466.4,2.9,2025-03-09,2025-03-16
+P609,Product_609,Dior,Concealer,Brown,Female,PayPal,7,706.2,3.9,2025-12-08,2025-12-10
+P610,Product_610,Dior,Blush,Nude,Male,Cash,8,1809.96,3.5,2025-07-20,2025-07-24
+P611,Product_611,MAC,Foundation,Brown,Male,PayPal,18,541.22,4.9,2025-07-01,2025-07-04
+P612,Product_612,Rare Beauty,Mascara,Pink,Male,GCash,4,2358.62,3.8,2025-11-30,2025-12-03
+P613,Product_613,Rare Beauty,Blush,Nude,Male,PayPal,1,1494.63,1.0,2025-10-21,2025-10-28
+P614,Product_614,Rare Beauty,Blush,Red,Male,PayPal,13,1292.91,3.6,2025-03-18,2025-03-24
+P615,Product_615,Fenty Beauty,Mascara,Nude,Female,Credit Card,11,2480.14,2.5,2025-12-04,2025-12-08
+P616,Product_616,Dior,Foundation,Nude,Male,Credit Card,12,1337.56,1.3,2025-03-29,2025-04-04
+P617,Product_617,Maybelline,Mascara,Red,Male,Cash,14,759.07,2.0,2025-04-09,2025-04-10
+P618,Product_618,Maybelline,Concealer,Red,Male,Cash,12,861.67,1.8,2025-02-17,2025-02-24
+P619,Product_619,Maybelline,Blush,Coral,Male,PayPal,3,2913.71,1.2,2025-09-23,2025-09-26
+P620,Product_620,Dior,Lipstick,Pink,Female,Credit Card,10,773.46,2.1,2025-05-12,2025-05-14
+P621,Product_621,MAC,Foundation,Coral,Female,Cash,5,1966.07,4.6,2025-03-26,2025-03-31
+P622,Product_622,Dior,Blush,Pink,Male,Credit Card,5,457.19,2.8,2025-12-19,2025-12-24
+P623,Product_623,Rare Beauty,Blush,Pink,Female,PayPal,14,1609.37,1.2,2025-11-06,2025-11-12
+P624,Product_624,Fenty Beauty,Concealer,Nude,Male,PayPal,3,2402.92,2.9,2025-04-16,2025-04-22
+P625,Product_625,Fenty Beauty,Mascara,Pink,Female,Credit Card,9,2057.61,3.2,2025-01-08,2025-01-11
+P626,Product_626,MAC,Lipstick,Red,Female,GCash,12,842.81,4.8,2025-10-19,2025-10-21
+P627,Product_627,MAC,Foundation,Red,Male,Cash,3,2030.23,2.3,2025-02-24,2025-02-26
+P628,Product_628,MAC,Blush,Red,Female,PayPal,20,2098.72,1.5,2025-09-17,2025-09-23
+P629,Product_629,MAC,Lipstick,Brown,Male,PayPal,8,380.61,3.5,2025-11-21,2025-11-24
+P630,Product_630,Dior,Blush,Red,Female,PayPal,8,632.06,4.7,2025-11-09,2025-11-16
+P631,Product_631,Rare Beauty,Mascara,Brown,Female,Cash,8,1715.79,3.3,2025-09-16,2025-09-23
+P632,Product_632,Maybelline,Foundation,Red,Female,PayPal,4,1870.35,1.9,2025-01-01,2025-01-07
+P633,Product_633,Dior,Lipstick,Coral,Male,Cash,2,572.87,4.8,2025-02-04,2025-02-11
+P634,Product_634,Dior,Concealer,Nude,Female,PayPal,11,2277.25,4.3,2025-04-04,2025-04-10
+P635,Product_635,MAC,Lipstick,Coral,Male,PayPal,7,2021.7,2.8,2025-01-13,2025-01-19
+P636,Product_636,Rare Beauty,Concealer,Red,Female,PayPal,12,2441.9,2.0,2025-12-25,2025-12-28
+P637,Product_637,Rare Beauty,Concealer,Coral,Female,Credit Card,13,1902.17,3.4,2025-08-27,2025-09-01
+P638,Product_638,Fenty Beauty,Blush,Red,Female,PayPal,6,1097.61,1.7,2025-04-09,2025-04-11
+P639,Product_639,Rare Beauty,Blush,Brown,Male,GCash,2,2833.44,4.2,2025-06-30,2025-07-07
+P640,Product_640,MAC,Lipstick,Brown,Male,Credit Card,14,2943.06,3.6,2025-06-11,2025-06-15
+P641,Product_641,Maybelline,Mascara,Coral,Female,GCash,4,2188.3,3.1,2025-08-18,2025-08-20
+P642,Product_642,Maybelline,Lipstick,Pink,Female,Cash,5,852.78,2.1,2025-12-19,2025-12-26
+P643,Product_643,Rare Beauty,Lipstick,Pink,Male,Cash,19,806.92,2.7,2025-09-12,2025-09-14
+P644,Product_644,MAC,Foundation,Brown,Female,GCash,1,2446.42,3.0,2025-08-11,2025-08-14
+P645,Product_645,Fenty Beauty,Foundation,Pink,Male,PayPal,2,1450.3,1.2,2025-05-17,2025-05-21
+P646,Product_646,Rare Beauty,Lipstick,Coral,Male,Credit Card,1,1440.33,4.4,2025-07-29,2025-07-30
+P647,Product_647,Fenty Beauty,Concealer,Red,Female,GCash,12,387.3,4.9,2025-02-26,2025-03-04
+P648,Product_648,Dior,Concealer,Nude,Female,Cash,5,2836.07,2.1,2025-03-24,2025-03-28
+P649,Product_649,Dior,Mascara,Nude,Male,Credit Card,12,941.78,2.4,2025-04-21,2025-04-23
+P650,Product_650,Dior,Concealer,Coral,Male,Cash,17,1297.62,2.5,2025-11-22,2025-11-28
+P651,Product_651,Dior,Lipstick,Coral,Female,GCash,14,1842.47,2.9,2025-12-11,2025-12-14
+P652,Product_652,Fenty Beauty,Blush,Nude,Female,Cash,8,2658.65,1.7,2025-05-30,2025-06-01
+P653,Product_653,Fenty Beauty,Concealer,Red,Female,PayPal,16,1342.05,3.5,2025-01-19,2025-01-22
+P654,Product_654,Rare Beauty,Blush,Nude,Male,PayPal,3,269.46,2.0,2025-08-03,2025-08-07
+P655,Product_655,Rare Beauty,Foundation,Pink,Female,PayPal,9,1002.03,3.6,2025-06-18,2025-06-25
+P656,Product_656,Maybelline,Concealer,Nude,Female,Credit Card,1,2498.17,4.3,2025-12-19,2025-12-22
+P657,Product_657,MAC,Lipstick,Brown,Female,GCash,19,2470.91,3.0,2025-10-29,2025-11-01
+P658,Product_658,MAC,Mascara,Coral,Female,Credit Card,19,1158.17,1.6,2025-03-07,2025-03-14
+P659,Product_659,Maybelline,Lipstick,Brown,Female,GCash,14,2783.06,1.0,2025-10-16,2025-10-19
+P660,Product_660,Rare Beauty,Lipstick,Red,Female,GCash,4,235.06,3.6,2025-07-01,2025-07-04
+P661,Product_661,Fenty Beauty,Mascara,Nude,Female,GCash,13,893.93,2.6,2025-05-08,2025-05-13
+P662,Product_662,Fenty Beauty,Lipstick,Nude,Female,GCash,10,1718.62,2.8,2025-12-17,2025-12-18
+P663,Product_663,Rare Beauty,Blush,Brown,Male,PayPal,14,2033.67,2.0,2025-08-23,2025-08-29
+P664,Product_664,Rare Beauty,Blush,Brown,Male,Cash,11,1398.27,3.9,2025-07-22,2025-07-29
+P665,Product_665,MAC,Mascara,Nude,Female,PayPal,9,857.21,4.8,2025-07-18,2025-07-21
+P666,Product_666,Maybelline,Foundation,Pink,Male,Credit Card,19,1275.55,3.5,2025-08-24,2025-08-31
+P667,Product_667,Fenty Beauty,Mascara,Coral,Female,PayPal,4,827.14,3.4,2025-02-25,2025-03-01
+P668,Product_668,Fenty Beauty,Concealer,Brown,Female,Cash,12,1354.77,2.9,2025-03-02,2025-03-06
+P669,Product_669,Dior,Foundation,Pink,Male,PayPal,10,2203.72,1.8,2025-09-27,2025-10-04
+P670,Product_670,Maybelline,Mascara,Red,Female,PayPal,17,1035.36,1.8,2025-08-12,2025-08-15
+P671,Product_671,Rare Beauty,Concealer,Brown,Female,Credit Card,9,1623.5,1.4,2025-09-12,2025-09-18
+P672,Product_672,Rare Beauty,Concealer,Red,Female,GCash,20,1600.93,4.7,2025-12-29,2026-01-04
+P673,Product_673,Maybelline,Mascara,Nude,Male,Credit Card,14,784.14,3.1,2025-11-06,2025-11-07
+P674,Product_674,Fenty Beauty,Lipstick,Pink,Male,GCash,4,2723.72,1.8,2025-09-27,2025-10-03
+P675,Product_675,Rare Beauty,Foundation,Red,Male,Cash,8,1733.65,2.7,2025-07-27,2025-07-31
+P676,Product_676,Maybelline,Concealer,Pink,Female,GCash,12,1917.29,2.8,2025-06-19,2025-06-20
+P677,Product_677,Dior,Foundation,Nude,Male,Credit Card,10,2214.29,3.4,2025-05-16,2025-05-23
+P678,Product_678,Dior,Lipstick,Nude,Female,Cash,2,2328.79,4.4,2025-07-10,2025-07-12
+P679,Product_679,Dior,Blush,Red,Female,PayPal,14,1430.61,3.1,2025-12-29,2025-12-31
+P680,Product_680,Fenty Beauty,Foundation,Red,Male,GCash,2,1134.14,3.5,2025-09-28,2025-10-03
+P681,Product_681,Rare Beauty,Blush,Brown,Female,GCash,16,395.97,4.8,2025-08-24,2025-08-26
+P682,Product_682,Rare Beauty,Blush,Nude,Female,Cash,15,387.31,3.3,2025-07-28,2025-07-29
+P683,Product_683,Fenty Beauty,Concealer,Brown,Female,GCash,16,1838.33,4.6,2025-08-30,2025-09-04
+P684,Product_684,Fenty Beauty,Lipstick,Nude,Female,PayPal,5,943.26,4.8,2025-06-30,2025-07-02
+P685,Product_685,MAC,Blush,Brown,Male,Cash,2,2349.18,1.1,2025-03-07,2025-03-12
+P686,Product_686,Maybelline,Concealer,Coral,Male,GCash,14,763.7,2.4,2025-08-23,2025-08-24
+P687,Product_687,Fenty Beauty,Blush,Brown,Female,Cash,17,2339.48,4.8,2025-02-05,2025-02-08
+P688,Product_688,Rare Beauty,Foundation,Nude,Female,PayPal,1,930.58,4.8,2025-10-11,2025-10-18
+P689,Product_689,Rare Beauty,Foundation,Pink,Male,Credit Card,17,1468.65,3.8,2025-02-18,2025-02-22
+P690,Product_690,Dior,Foundation,Nude,Male,GCash,10,2384.88,4.7,2025-07-12,2025-07-18
+P691,Product_691,Rare Beauty,Concealer,Coral,Female,GCash,11,2160.39,4.4,2025-12-16,2025-12-19
+P692,Product_692,Dior,Concealer,Nude,Male,PayPal,1,2403.3,1.1,2025-12-08,2025-12-15
+P693,Product_693,Fenty Beauty,Foundation,Nude,Female,GCash,11,987.36,4.6,2025-09-02,2025-09-07
+P694,Product_694,Dior,Foundation,Nude,Female,PayPal,18,230.86,4.2,2025-06-15,2025-06-22
+P695,Product_695,Dior,Lipstick,Red,Male,PayPal,4,2849.57,2.7,2025-01-18,2025-01-23
+P696,Product_696,Maybelline,Blush,Nude,Male,Cash,11,2552.53,4.7,2025-11-28,2025-11-30
+P697,Product_697,MAC,Lipstick,Red,Male,PayPal,12,288.13,2.9,2025-12-27,2025-12-31
+P698,Product_698,MAC,Concealer,Nude,Male,PayPal,1,867.14,4.9,2025-05-03,2025-05-10
+P699,Product_699,Rare Beauty,Blush,Pink,Male,PayPal,14,2902.76,1.8,2025-08-02,2025-08-04
+P700,Product_700,MAC,Foundation,Brown,Male,PayPal,1,614.26,2.9,2025-04-06,2025-04-09
+P701,Product_701,Dior,Concealer,Coral,Male,GCash,15,343.16,1.5,2025-08-27,2025-08-29
+P702,Product_702,Fenty Beauty,Blush,Nude,Female,Credit Card,8,1786.92,1.8,2025-04-20,2025-04-22
+P703,Product_703,Rare Beauty,Concealer,Brown,Male,GCash,8,1259.44,1.6,2025-06-02,2025-06-05
+P704,Product_704,MAC,Foundation,Coral,Male,Credit Card,1,674.97,2.5,2025-09-01,2025-09-04
+P705,Product_705,Rare Beauty,Concealer,Brown,Female,GCash,8,1911.15,4.0,2025-11-16,2025-11-20
+P706,Product_706,Fenty Beauty,Mascara,Red,Female,PayPal,7,805.03,2.5,2025-08-09,2025-08-15
+P707,Product_707,Dior,Mascara,Nude,Male,Credit Card,17,2573.48,2.2,2025-04-20,2025-04-24
+P708,Product_708,Fenty Beauty,Concealer,Coral,Male,PayPal,7,2603.53,1.9,2025-08-29,2025-09-05
+P709,Product_709,Rare Beauty,Concealer,Brown,Female,GCash,8,1608.33,1.4,2025-02-17,2025-02-23
+P710,Product_710,Maybelline,Lipstick,Red,Female,Cash,15,2593.0,2.0,2025-09-19,2025-09-25
+P711,Product_711,Fenty Beauty,Foundation,Red,Female,Credit Card,7,1345.3,5.0,2025-08-29,2025-08-31
+P712,Product_712,Maybelline,Concealer,Red,Female,Cash,16,231.31,4.7,2025-10-01,2025-10-07
+P713,Product_713,Maybelline,Foundation,Pink,Female,Credit Card,13,2686.31,1.2,2025-12-19,2025-12-25
+P714,Product_714,MAC,Concealer,Pink,Male,Credit Card,5,2268.93,2.0,2025-08-02,2025-08-05
+P715,Product_715,Rare Beauty,Lipstick,Coral,Female,Cash,19,1619.56,4.7,2025-03-01,2025-03-02
+P716,Product_716,Rare Beauty,Lipstick,Brown,Male,Cash,6,1773.25,1.7,2025-02-18,2025-02-21
+P717,Product_717,Fenty Beauty,Lipstick,Nude,Male,Cash,4,1807.83,4.7,2025-09-24,2025-09-30
+P718,Product_718,Rare Beauty,Lipstick,Red,Female,Cash,5,305.41,1.1,2025-05-13,2025-05-16
+P719,Product_719,MAC,Concealer,Coral,Male,GCash,1,561.49,4.6,2025-12-29,2026-01-05
+P720,Product_720,Maybelline,Mascara,Coral,Female,Cash,3,904.1,3.5,2025-11-27,2025-11-30
+P721,Product_721,Dior,Concealer,Coral,Female,Cash,13,1252.47,2.6,2025-04-21,2025-04-26
+P722,Product_722,Maybelline,Lipstick,Brown,Female,GCash,8,700.03,3.4,2025-01-06,2025-01-12
+P723,Product_723,Rare Beauty,Mascara,Red,Male,PayPal,13,1204.05,2.2,2025-08-29,2025-09-02
+P724,Product_724,Dior,Blush,Brown,Female,PayPal,14,1955.86,5.0,2025-06-11,2025-06-18
+P725,Product_725,MAC,Mascara,Nude,Female,Credit Card,8,2853.35,1.4,2025-11-29,2025-12-04
+P726,Product_726,Rare Beauty,Mascara,Brown,Female,PayPal,8,1255.3,4.1,2025-07-12,2025-07-14
+P727,Product_727,MAC,Mascara,Nude,Female,GCash,2,2696.22,4.0,2025-01-03,2025-01-09
+P728,Product_728,Fenty Beauty,Blush,Red,Female,Cash,12,822.46,2.8,2025-04-05,2025-04-12
+P729,Product_729,Rare Beauty,Lipstick,Nude,Female,Cash,6,2865.1,4.9,2025-01-31,2025-02-05
+P730,Product_730,Rare Beauty,Lipstick,Nude,Male,PayPal,17,2908.4,3.8,2025-02-03,2025-02-08
+P731,Product_731,MAC,Foundation,Pink,Male,Credit Card,16,2445.46,4.4,2025-08-17,2025-08-22
+P732,Product_732,Rare Beauty,Blush,Coral,Male,Credit Card,17,2460.66,4.6,2025-07-06,2025-07-13
+P733,Product_733,Maybelline,Lipstick,Red,Male,GCash,19,302.38,1.1,2025-02-23,2025-02-28
+P734,Product_734,MAC,Lipstick,Red,Female,Cash,18,572.22,3.0,2025-07-15,2025-07-21
+P735,Product_735,Rare Beauty,Blush,Brown,Female,Credit Card,18,2570.42,3.9,2025-03-09,2025-03-10
+P736,Product_736,Fenty Beauty,Mascara,Nude,Male,Credit Card,16,2908.35,2.2,2025-11-10,2025-11-17
+P737,Product_737,Maybelline,Mascara,Nude,Male,PayPal,20,1308.89,1.5,2025-11-11,2025-11-16
+P738,Product_738,MAC,Foundation,Brown,Male,Cash,2,1753.99,5.0,2025-07-28,2025-07-31
+P739,Product_739,Dior,Concealer,Red,Female,GCash,9,1132.34,1.4,2025-10-30,2025-11-03
+P740,Product_740,Dior,Foundation,Nude,Male,PayPal,18,224.32,3.8,2025-08-31,2025-09-06
+P741,Product_741,MAC,Lipstick,Coral,Female,Credit Card,9,2763.27,4.0,2025-02-14,2025-02-20
+P742,Product_742,Dior,Concealer,Nude,Male,Cash,13,2341.08,2.6,2025-12-12,2025-12-15
+P743,Product_743,Dior,Mascara,Pink,Male,Cash,9,2346.88,1.8,2025-08-12,2025-08-17
+P744,Product_744,Dior,Lipstick,Red,Female,Cash,9,359.9,3.7,2025-11-20,2025-11-25
+P745,Product_745,Maybelline,Foundation,Pink,Male,PayPal,12,1497.82,1.8,2025-07-19,2025-07-25
+P746,Product_746,Maybelline,Lipstick,Pink,Female,PayPal,9,2498.25,4.8,2025-12-09,2025-12-13
+P747,Product_747,Fenty Beauty,Blush,Red,Female,Credit Card,9,2772.31,4.0,2025-10-21,2025-10-24
+P748,Product_748,Maybelline,Mascara,Nude,Female,GCash,18,719.42,3.9,2025-12-05,2025-12-10
+P749,Product_749,MAC,Concealer,Red,Male,Cash,1,993.95,4.0,2025-07-25,2025-07-30
+P750,Product_750,MAC,Foundation,Brown,Female,GCash,20,2673.16,1.4,2025-10-08,2025-10-12
+P751,Product_751,Dior,Concealer,Pink,Female,PayPal,14,2329.55,1.8,2025-10-24,2025-10-29
+P752,Product_752,Rare Beauty,Concealer,Red,Male,PayPal,13,915.64,1.3,2025-01-15,2025-01-21
+P753,Product_753,Maybelline,Mascara,Nude,Male,PayPal,3,2160.86,4.4,2025-10-01,2025-10-02
+P754,Product_754,Dior,Lipstick,Nude,Female,Cash,13,2369.04,2.5,2025-03-12,2025-03-15
+P755,Product_755,Dior,Mascara,Nude,Female,PayPal,6,1807.39,3.3,2025-06-17,2025-06-19
+P756,Product_756,Rare Beauty,Foundation,Coral,Female,Cash,19,2765.07,3.4,2025-07-09,2025-07-15
+P757,Product_757,MAC,Lipstick,Brown,Female,GCash,12,747.43,1.8,2025-02-04,2025-02-05
+P758,Product_758,Maybelline,Concealer,Pink,Female,GCash,3,661.15,3.1,2025-10-28,2025-10-29
+P759,Product_759,Dior,Blush,Coral,Female,Credit Card,5,1336.15,3.6,2025-02-22,2025-02-23
+P760,Product_760,MAC,Foundation,Coral,Female,PayPal,9,2492.07,3.6,2025-08-01,2025-08-05
+P761,Product_761,Rare Beauty,Mascara,Nude,Female,Credit Card,10,2999.86,2.5,2025-10-18,2025-10-23
+P762,Product_762,Dior,Mascara,Brown,Female,Cash,19,2611.35,1.4,2025-02-12,2025-02-18
+P763,Product_763,MAC,Lipstick,Coral,Male,GCash,15,2942.03,2.1,2025-08-07,2025-08-12
+P764,Product_764,Dior,Mascara,Nude,Male,Credit Card,2,2663.51,4.9,2025-09-02,2025-09-08
+P765,Product_765,Dior,Concealer,Pink,Female,PayPal,14,655.58,2.0,2025-11-28,2025-12-03
+P766,Product_766,Dior,Foundation,Red,Male,PayPal,11,1850.96,2.5,2025-05-22,2025-05-27
+P767,Product_767,Fenty Beauty,Concealer,Coral,Male,PayPal,7,1336.57,4.4,2025-02-17,2025-02-21
+P768,Product_768,Dior,Blush,Nude,Male,GCash,5,1988.17,3.9,2025-11-07,2025-11-13
+P769,Product_769,MAC,Mascara,Red,Male,PayPal,9,2328.31,4.1,2025-05-20,2025-05-26
+P770,Product_770,MAC,Lipstick,Red,Male,Credit Card,20,1187.58,4.3,2025-11-03,2025-11-04
+P771,Product_771,Fenty Beauty,Blush,Brown,Male,GCash,19,334.11,3.0,2025-04-20,2025-04-25
+P772,Product_772,Maybelline,Foundation,Pink,Female,Credit Card,17,2925.13,5.0,2025-10-11,2025-10-13
+P773,Product_773,Maybelline,Mascara,Red,Female,PayPal,4,2670.84,4.0,2025-05-31,2025-06-07
+P774,Product_774,MAC,Mascara,Pink,Male,Credit Card,20,1160.13,3.2,2025-06-14,2025-06-20
+P775,Product_775,Rare Beauty,Foundation,Red,Female,GCash,8,644.99,4.7,2025-10-01,2025-10-02
+P776,Product_776,Rare Beauty,Foundation,Red,Female,GCash,14,2858.13,2.1,2025-07-13,2025-07-19
+P777,Product_777,Dior,Concealer,Coral,Female,Credit Card,20,1411.84,3.7,2025-02-11,2025-02-16
+P778,Product_778,Rare Beauty,Mascara,Brown,Male,PayPal,15,1501.22,1.5,2025-01-13,2025-01-20
+P779,Product_779,Dior,Foundation,Nude,Male,GCash,12,2067.74,2.0,2025-07-12,2025-07-18
+P780,Product_780,MAC,Lipstick,Coral,Female,Credit Card,2,1274.25,4.7,2025-11-27,2025-12-02
+P781,Product_781,Dior,Lipstick,Nude,Male,GCash,20,2285.25,2.8,2025-08-03,2025-08-06
+P782,Product_782,Dior,Blush,Coral,Male,Cash,11,1748.32,3.8,2025-06-27,2025-07-02
+P783,Product_783,Dior,Blush,Coral,Female,Cash,9,872.38,3.0,2025-07-12,2025-07-16
+P784,Product_784,Maybelline,Lipstick,Brown,Male,GCash,7,2608.57,2.3,2025-03-16,2025-03-19
+P785,Product_785,Fenty Beauty,Blush,Pink,Male,Credit Card,4,2897.81,2.3,2025-12-01,2025-12-03
+P786,Product_786,Rare Beauty,Blush,Brown,Female,Cash,6,330.65,3.4,2025-02-07,2025-02-12
+P787,Product_787,Fenty Beauty,Concealer,Red,Female,Credit Card,9,1172.79,4.7,2025-03-18,2025-03-25
+P788,Product_788,Maybelline,Concealer,Brown,Male,PayPal,18,1990.15,1.7,2025-02-26,2025-03-03
+P789,Product_789,Dior,Foundation,Red,Female,Credit Card,9,2909.87,4.6,2025-11-07,2025-11-13
+P790,Product_790,MAC,Foundation,Pink,Male,Cash,15,1881.85,4.5,2025-12-23,2025-12-26
+P791,Product_791,Fenty Beauty,Blush,Nude,Female,GCash,13,2939.57,2.6,2025-03-27,2025-03-29
+P792,Product_792,MAC,Lipstick,Red,Male,Credit Card,7,1939.17,3.0,2025-06-28,2025-06-29
+P793,Product_793,Maybelline,Concealer,Brown,Female,PayPal,3,1974.15,3.4,2025-10-21,2025-10-28
+P794,Product_794,Fenty Beauty,Lipstick,Red,Male,Cash,7,1286.44,4.1,2025-08-26,2025-08-31
+P795,Product_795,Maybelline,Blush,Red,Female,PayPal,18,246.41,1.5,2025-08-28,2025-09-04
+P796,Product_796,MAC,Foundation,Nude,Female,GCash,4,736.03,4.5,2025-05-16,2025-05-19
+P797,Product_797,MAC,Concealer,Nude,Female,GCash,5,1512.02,1.5,2025-04-10,2025-04-17
+P798,Product_798,Rare Beauty,Mascara,Brown,Female,Credit Card,8,2562.04,2.5,2025-06-04,2025-06-07
+P799,Product_799,MAC,Blush,Coral,Female,Cash,8,491.14,1.5,2025-12-22,2025-12-23
+P800,Product_800,MAC,Mascara,Brown,Male,GCash,7,2760.22,1.1,2025-04-04,2025-04-05
+P801,Product_801,Maybelline,Blush,Coral,Male,Credit Card,20,1732.46,3.1,2025-03-30,2025-04-01
+P802,Product_802,Dior,Blush,Pink,Male,PayPal,9,1697.78,2.8,2025-04-28,2025-05-01
+P803,Product_803,MAC,Foundation,Coral,Female,PayPal,12,2701.59,4.6,2025-08-12,2025-08-13
+P804,Product_804,Fenty Beauty,Blush,Nude,Male,Cash,10,2003.35,1.2,2025-03-16,2025-03-17
+P805,Product_805,Maybelline,Blush,Pink,Male,Credit Card,13,450.5,1.4,2025-03-27,2025-03-28
+P806,Product_806,Fenty Beauty,Concealer,Pink,Male,Credit Card,7,1177.64,1.8,2025-09-14,2025-09-18
+P807,Product_807,Maybelline,Lipstick,Brown,Female,PayPal,19,2257.32,3.4,2025-04-19,2025-04-25
+P808,Product_808,Dior,Mascara,Coral,Female,Cash,17,2613.54,4.9,2025-12-26,2025-12-31
+P809,Product_809,MAC,Blush,Coral,Male,GCash,6,1144.99,4.7,2025-12-07,2025-12-14
+P810,Product_810,Fenty Beauty,Concealer,Coral,Female,PayPal,17,462.62,1.4,2025-07-15,2025-07-18
+P811,Product_811,Fenty Beauty,Foundation,Pink,Male,GCash,19,1091.94,3.5,2025-12-22,2025-12-27
+P812,Product_812,Fenty Beauty,Mascara,Pink,Male,Credit Card,3,2800.63,1.2,2025-06-23,2025-06-27
+P813,Product_813,Fenty Beauty,Concealer,Nude,Male,Cash,10,391.15,1.2,2025-05-02,2025-05-08
+P814,Product_814,Maybelline,Lipstick,Coral,Female,Cash,12,425.71,2.7,2025-03-07,2025-03-12
+P815,Product_815,Maybelline,Concealer,Red,Male,GCash,14,2220.82,3.8,2025-05-20,2025-05-24
+P816,Product_816,Dior,Lipstick,Red,Female,GCash,1,542.07,1.7,2025-06-01,2025-06-02
+P817,Product_817,Maybelline,Lipstick,Coral,Male,Credit Card,19,458.09,4.0,2025-04-07,2025-04-14
+P818,Product_818,Fenty Beauty,Foundation,Nude,Female,PayPal,10,2381.99,2.0,2025-10-08,2025-10-09
+P819,Product_819,Rare Beauty,Blush,Pink,Male,Cash,9,2586.77,3.9,2025-06-15,2025-06-20
+P820,Product_820,MAC,Blush,Pink,Female,GCash,14,2879.51,3.2,2025-10-07,2025-10-08
+P821,Product_821,Dior,Concealer,Nude,Male,Credit Card,13,2200.35,3.5,2025-05-14,2025-05-19
+P822,Product_822,Rare Beauty,Lipstick,Nude,Female,Cash,15,1651.51,3.0,2025-05-30,2025-05-31
+P823,Product_823,Fenty Beauty,Blush,Nude,Female,PayPal,17,2918.73,4.6,2025-09-15,2025-09-22
+P824,Product_824,Fenty Beauty,Blush,Brown,Female,Cash,7,382.19,4.7,2025-09-07,2025-09-14
+P825,Product_825,Rare Beauty,Blush,Pink,Female,Credit Card,5,409.25,5.0,2025-02-02,2025-02-03
+P826,Product_826,MAC,Lipstick,Pink,Male,Credit Card,17,982.09,3.3,2025-03-11,2025-03-15
+P827,Product_827,Fenty Beauty,Foundation,Nude,Male,PayPal,12,546.24,2.5,2025-12-18,2025-12-20
+P828,Product_828,MAC,Mascara,Pink,Female,GCash,12,2582.85,2.5,2025-10-27,2025-10-29
+P829,Product_829,MAC,Concealer,Pink,Female,GCash,1,1682.38,3.2,2025-05-24,2025-05-28
+P830,Product_830,Dior,Lipstick,Brown,Female,Credit Card,9,1336.48,1.4,2025-06-11,2025-06-17
+P831,Product_831,Rare Beauty,Foundation,Pink,Female,GCash,7,2610.85,1.6,2025-02-20,2025-02-26
+P832,Product_832,Fenty Beauty,Concealer,Coral,Female,Cash,14,797.26,2.8,2025-07-16,2025-07-22
+P833,Product_833,Maybelline,Concealer,Nude,Male,GCash,13,498.35,3.7,2025-03-20,2025-03-25
+P834,Product_834,MAC,Lipstick,Brown,Female,PayPal,2,856.83,4.6,2025-07-21,2025-07-26
+P835,Product_835,Fenty Beauty,Blush,Nude,Female,Credit Card,9,2898.08,4.7,2025-04-09,2025-04-11
+P836,Product_836,Maybelline,Blush,Coral,Female,Credit Card,18,1249.34,2.1,2025-03-11,2025-03-14
+P837,Product_837,MAC,Foundation,Nude,Female,Credit Card,11,2732.67,4.8,2025-02-08,2025-02-12
+P838,Product_838,Fenty Beauty,Concealer,Nude,Female,PayPal,10,944.25,4.1,2025-03-12,2025-03-18
+P839,Product_839,Rare Beauty,Concealer,Coral,Male,Cash,10,1123.77,1.7,2025-10-01,2025-10-05
+P840,Product_840,Fenty Beauty,Lipstick,Pink,Male,Cash,1,723.41,2.4,2025-05-29,2025-06-02
+P841,Product_841,Fenty Beauty,Concealer,Pink,Female,Credit Card,2,1365.88,3.2,2025-05-07,2025-05-09
+P842,Product_842,Fenty Beauty,Mascara,Brown,Female,Cash,4,668.28,3.2,2025-11-18,2025-11-25
+P843,Product_843,Dior,Mascara,Pink,Male,Credit Card,17,665.94,2.3,2025-05-30,2025-06-02
+P844,Product_844,Rare Beauty,Lipstick,Nude,Female,Credit Card,6,951.71,3.8,2025-08-18,2025-08-25
+P845,Product_845,Fenty Beauty,Foundation,Nude,Male,Credit Card,6,694.6,2.6,2025-11-09,2025-11-16
+P846,Product_846,Maybelline,Concealer,Nude,Female,PayPal,12,2169.55,2.9,2025-01-25,2025-01-29
+P847,Product_847,Dior,Mascara,Red,Male,GCash,4,1202.49,3.4,2025-06-25,2025-06-27
+P848,Product_848,Maybelline,Concealer,Coral,Female,GCash,12,703.95,1.5,2026-01-01,2026-01-05
+P849,Product_849,Maybelline,Blush,Coral,Female,PayPal,19,2486.17,4.7,2025-06-04,2025-06-08
+P850,Product_850,Dior,Concealer,Coral,Female,GCash,19,1657.34,1.2,2025-10-08,2025-10-12
+P851,Product_851,MAC,Mascara,Pink,Male,Cash,14,373.52,2.1,2025-05-24,2025-05-31
+P852,Product_852,Rare Beauty,Foundation,Pink,Male,GCash,19,1759.1,2.4,2025-02-07,2025-02-09
+P853,Product_853,Maybelline,Concealer,Brown,Male,Credit Card,9,1712.85,1.6,2025-10-25,2025-10-30
+P854,Product_854,Dior,Mascara,Red,Female,Credit Card,11,1265.46,1.7,2025-05-28,2025-06-01
+P855,Product_855,Maybelline,Mascara,Nude,Male,PayPal,17,2627.22,3.0,2025-10-18,2025-10-21
+P856,Product_856,Dior,Mascara,Pink,Male,Credit Card,8,207.71,2.7,2025-10-31,2025-11-02
+P857,Product_857,MAC,Mascara,Coral,Female,GCash,20,658.63,1.3,2025-08-03,2025-08-08
+P858,Product_858,Fenty Beauty,Lipstick,Brown,Female,Credit Card,13,1601.08,3.7,2025-10-04,2025-10-05
+P859,Product_859,Fenty Beauty,Blush,Brown,Female,PayPal,10,2708.54,3.9,2025-07-29,2025-08-02
+P860,Product_860,Fenty Beauty,Foundation,Nude,Male,GCash,7,1078.7,1.1,2025-01-18,2025-01-21
+P861,Product_861,MAC,Blush,Coral,Male,GCash,18,261.52,2.8,2025-10-10,2025-10-11
+P862,Product_862,Maybelline,Concealer,Coral,Male,GCash,3,485.4,1.9,2025-12-19,2025-12-24
+P863,Product_863,Fenty Beauty,Blush,Brown,Female,Cash,3,2778.44,4.1,2025-09-08,2025-09-14
+P864,Product_864,MAC,Lipstick,Coral,Male,Cash,8,2427.61,4.3,2025-08-09,2025-08-12
+P865,Product_865,Maybelline,Foundation,Pink,Male,PayPal,5,475.04,3.2,2025-11-23,2025-11-27
+P866,Product_866,Rare Beauty,Concealer,Nude,Female,Credit Card,14,1029.03,1.1,2025-08-21,2025-08-22
+P867,Product_867,Fenty Beauty,Blush,Coral,Male,GCash,2,948.47,1.5,2025-01-14,2025-01-20
+P868,Product_868,Maybelline,Concealer,Nude,Female,GCash,3,1496.79,4.3,2025-03-29,2025-04-01
+P869,Product_869,MAC,Lipstick,Pink,Female,GCash,10,2469.48,4.3,2025-09-13,2025-09-19
+P870,Product_870,Rare Beauty,Concealer,Brown,Male,GCash,3,1199.24,3.1,2025-11-22,2025-11-28
+P871,Product_871,Fenty Beauty,Mascara,Coral,Male,Credit Card,17,1362.25,2.6,2025-05-27,2025-05-30
+P872,Product_872,Maybelline,Concealer,Coral,Female,PayPal,13,1590.21,3.7,2025-09-10,2025-09-16
+P873,Product_873,Dior,Blush,Pink,Male,Cash,1,1701.01,1.8,2025-06-29,2025-06-30
+P874,Product_874,Maybelline,Foundation,Brown,Female,GCash,2,339.19,3.4,2025-02-05,2025-02-12
+P875,Product_875,MAC,Blush,Nude,Male,Credit Card,20,284.7,4.1,2025-08-18,2025-08-19
+P876,Product_876,Dior,Mascara,Red,Male,Cash,11,1963.39,2.0,2025-01-09,2025-01-13
+P877,Product_877,Dior,Concealer,Pink,Male,Credit Card,4,971.68,1.5,2025-01-17,2025-01-18
+P878,Product_878,Fenty Beauty,Blush,Red,Male,Credit Card,10,1760.39,4.7,2025-02-27,2025-03-01
+P879,Product_879,Rare Beauty,Foundation,Coral,Female,PayPal,11,2861.03,1.4,2025-01-31,2025-02-06
+P880,Product_880,Rare Beauty,Foundation,Coral,Male,PayPal,4,1129.36,2.0,2025-04-21,2025-04-25
+P881,Product_881,Fenty Beauty,Foundation,Pink,Female,Credit Card,1,1251.13,1.8,2025-04-21,2025-04-25
+P882,Product_882,Dior,Concealer,Coral,Male,Credit Card,9,2311.64,4.5,2025-09-30,2025-10-01
+P883,Product_883,Fenty Beauty,Mascara,Pink,Male,PayPal,8,267.88,1.6,2025-07-22,2025-07-24
+P884,Product_884,Rare Beauty,Mascara,Red,Female,Cash,10,1687.67,4.5,2025-07-15,2025-07-18
+P885,Product_885,Maybelline,Blush,Pink,Female,Cash,8,1183.19,3.4,2025-04-16,2025-04-20
+P886,Product_886,Rare Beauty,Foundation,Red,Male,PayPal,1,2454.57,1.6,2025-08-08,2025-08-09
+P887,Product_887,Fenty Beauty,Concealer,Red,Female,Credit Card,8,288.68,4.2,2025-12-26,2025-12-29
+P888,Product_888,MAC,Lipstick,Brown,Female,Cash,4,2462.86,4.7,2025-05-24,2025-05-26
+P889,Product_889,Fenty Beauty,Concealer,Red,Female,GCash,20,2595.55,3.7,2025-06-10,2025-06-11
+P890,Product_890,Maybelline,Mascara,Pink,Male,GCash,20,2749.45,2.8,2025-07-19,2025-07-24
+P891,Product_891,Maybelline,Foundation,Coral,Female,GCash,12,579.96,2.9,2025-03-20,2025-03-23
+P892,Product_892,Fenty Beauty,Lipstick,Brown,Male,PayPal,8,2713.56,3.0,2025-07-17,2025-07-23
+P893,Product_893,MAC,Mascara,Red,Male,Cash,18,2446.31,1.9,2025-06-08,2025-06-15
+P894,Product_894,Dior,Blush,Coral,Female,Credit Card,14,2317.22,2.6,2025-10-24,2025-10-28
+P895,Product_895,Rare Beauty,Concealer,Coral,Male,Cash,9,2837.6,1.7,2025-04-02,2025-04-04
+P896,Product_896,Rare Beauty,Concealer,Nude,Male,GCash,7,2742.51,3.6,2025-11-30,2025-12-04
+P897,Product_897,Maybelline,Mascara,Coral,Female,GCash,12,783.14,2.4,2025-07-16,2025-07-17
+P898,Product_898,Fenty Beauty,Foundation,Red,Female,PayPal,13,1366.4,3.1,2025-03-28,2025-03-29
+P899,Product_899,Dior,Blush,Pink,Female,Cash,1,612.26,2.5,2025-11-12,2025-11-16
+P900,Product_900,Dior,Lipstick,Nude,Female,Credit Card,8,1970.38,1.0,2025-06-13,2025-06-19
+P901,Product_901,Rare Beauty,Lipstick,Red,Female,Credit Card,19,1342.18,2.3,2025-05-06,2025-05-12
+P902,Product_902,Maybelline,Mascara,Brown,Female,GCash,6,2767.34,1.6,2025-06-07,2025-06-10
+P903,Product_903,Dior,Mascara,Pink,Female,Cash,8,942.39,2.2,2025-03-20,2025-03-24
+P904,Product_904,Dior,Concealer,Pink,Male,GCash,4,2781.01,3.0,2025-03-31,2025-04-02
+P905,Product_905,MAC,Blush,Coral,Male,Credit Card,8,405.45,3.1,2025-08-10,2025-08-13
+P906,Product_906,Maybelline,Concealer,Coral,Female,Cash,19,2238.57,2.7,2025-04-01,2025-04-05
+P907,Product_907,Maybelline,Foundation,Nude,Male,Credit Card,12,1305.07,4.7,2025-07-23,2025-07-28
+P908,Product_908,Dior,Lipstick,Brown,Male,GCash,3,1375.85,1.7,2025-09-01,2025-09-05
+P909,Product_909,Dior,Mascara,Pink,Female,Credit Card,3,832.06,1.7,2025-09-04,2025-09-08
+P910,Product_910,Fenty Beauty,Foundation,Red,Male,Cash,18,606.88,2.2,2025-12-22,2025-12-28
+P911,Product_911,Fenty Beauty,Lipstick,Nude,Female,PayPal,8,1171.48,2.2,2025-07-20,2025-07-26
+P912,Product_912,Maybelline,Foundation,Coral,Male,Credit Card,7,2144.89,3.5,2025-12-18,2025-12-23
+P913,Product_913,Dior,Lipstick,Brown,Female,GCash,7,1647.44,4.7,2025-07-26,2025-07-30
+P914,Product_914,Rare Beauty,Concealer,Brown,Female,Credit Card,18,1546.23,3.5,2025-05-20,2025-05-27
+P915,Product_915,Fenty Beauty,Concealer,Red,Female,Cash,7,1809.23,4.0,2025-07-12,2025-07-14
+P916,Product_916,MAC,Foundation,Brown,Male,GCash,12,2333.87,4.1,2025-08-20,2025-08-21
+P917,Product_917,Maybelline,Mascara,Pink,Female,GCash,19,2192.27,4.0,2025-10-22,2025-10-29
+P918,Product_918,Rare Beauty,Concealer,Nude,Male,Credit Card,18,2535.78,4.9,2025-08-13,2025-08-18
+P919,Product_919,Maybelline,Mascara,Brown,Female,Credit Card,13,776.19,1.7,2025-07-08,2025-07-10
+P920,Product_920,MAC,Concealer,Brown,Male,Cash,9,2152.03,2.7,2025-01-24,2025-01-26
+P921,Product_921,MAC,Mascara,Red,Female,Cash,10,1000.81,3.9,2025-12-15,2025-12-19
+P922,Product_922,Fenty Beauty,Mascara,Red,Female,Cash,4,440.79,2.2,2025-09-07,2025-09-10
+P923,Product_923,Rare Beauty,Mascara,Brown,Female,Cash,18,1688.67,4.0,2025-06-03,2025-06-08
+P924,Product_924,Dior,Blush,Pink,Female,GCash,17,728.25,2.9,2025-10-12,2025-10-16
+P925,Product_925,Maybelline,Mascara,Red,Male,Cash,3,2671.03,1.4,2025-12-17,2025-12-18
+P926,Product_926,Maybelline,Concealer,Pink,Male,Cash,15,2888.21,4.5,2025-04-30,2025-05-05
+P927,Product_927,Dior,Mascara,Nude,Male,PayPal,12,1837.53,2.3,2025-05-06,2025-05-11
+P928,Product_928,Maybelline,Mascara,Pink,Female,Cash,10,735.41,1.8,2025-11-17,2025-11-21
+P929,Product_929,MAC,Foundation,Nude,Male,PayPal,8,2245.96,1.9,2025-02-06,2025-02-09
+P930,Product_930,Dior,Mascara,Coral,Female,Cash,5,2415.17,3.2,2025-03-11,2025-03-13
+P931,Product_931,Rare Beauty,Blush,Coral,Male,GCash,15,242.05,3.5,2025-02-12,2025-02-17
+P932,Product_932,Maybelline,Concealer,Pink,Female,PayPal,13,2740.79,2.9,2025-05-25,2025-05-28
+P933,Product_933,Dior,Lipstick,Coral,Female,Cash,7,519.6,3.4,2025-08-31,2025-09-02
+P934,Product_934,Fenty Beauty,Mascara,Nude,Male,GCash,14,2504.54,4.4,2025-05-19,2025-05-20
+P935,Product_935,Maybelline,Mascara,Coral,Female,PayPal,4,1507.98,3.5,2025-07-02,2025-07-07
+P936,Product_936,Maybelline,Mascara,Brown,Male,GCash,15,682.66,4.1,2025-09-05,2025-09-12
+P937,Product_937,Dior,Blush,Red,Male,Cash,15,2791.37,3.3,2025-11-04,2025-11-11
+P938,Product_938,Rare Beauty,Blush,Coral,Male,PayPal,19,981.25,1.7,2025-01-10,2025-01-12
+P939,Product_939,Fenty Beauty,Blush,Red,Female,PayPal,7,382.95,3.2,2025-09-23,2025-09-30
+P940,Product_940,Fenty Beauty,Mascara,Brown,Female,GCash,5,354.32,3.6,2025-07-02,2025-07-05
+P941,Product_941,Fenty Beauty,Mascara,Pink,Male,Credit Card,2,2333.54,1.4,2025-05-17,2025-05-18
+P942,Product_942,Maybelline,Mascara,Pink,Male,GCash,14,203.15,1.0,2025-11-20,2025-11-25
+P943,Product_943,Maybelline,Lipstick,Pink,Male,Cash,13,2614.75,3.5,2025-02-20,2025-02-27
+P944,Product_944,Fenty Beauty,Lipstick,Pink,Male,GCash,6,1502.2,1.3,2025-05-01,2025-05-05
+P945,Product_945,Maybelline,Concealer,Red,Female,Credit Card,14,411.83,1.0,2025-03-15,2025-03-18
+P946,Product_946,Dior,Blush,Brown,Female,Cash,15,1974.8,4.4,2025-10-11,2025-10-17
+P947,Product_947,Rare Beauty,Blush,Coral,Male,PayPal,20,958.86,4.8,2025-04-13,2025-04-18
+P948,Product_948,MAC,Concealer,Nude,Female,PayPal,13,2853.14,2.4,2025-04-01,2025-04-03
+P949,Product_949,Fenty Beauty,Lipstick,Pink,Female,PayPal,15,2646.56,4.6,2025-02-26,2025-03-05
+P950,Product_950,Maybelline,Blush,Brown,Female,GCash,15,1230.33,4.0,2025-03-07,2025-03-11
+P951,Product_951,MAC,Concealer,Red,Male,Cash,15,1319.31,1.0,2025-01-26,2025-01-28
+P952,Product_952,Fenty Beauty,Blush,Nude,Male,GCash,10,2312.02,2.4,2025-03-11,2025-03-14
+P953,Product_953,Fenty Beauty,Concealer,Brown,Male,PayPal,17,2352.23,2.4,2025-04-17,2025-04-19
+P954,Product_954,MAC,Concealer,Brown,Female,Credit Card,11,1271.21,4.2,2025-04-02,2025-04-09
+P955,Product_955,Maybelline,Blush,Red,Female,PayPal,4,213.56,2.7,2025-11-13,2025-11-14
+P956,Product_956,Rare Beauty,Lipstick,Coral,Female,GCash,3,1523.76,4.0,2025-06-06,2025-06-13
+P957,Product_957,Fenty Beauty,Blush,Coral,Male,Cash,19,2301.8,2.3,2025-08-24,2025-08-27
+P958,Product_958,Maybelline,Blush,Pink,Male,PayPal,15,1585.7,4.2,2025-03-16,2025-03-23
+P959,Product_959,MAC,Foundation,Coral,Male,PayPal,1,1573.33,1.3,2025-12-31,2026-01-05
+P960,Product_960,Rare Beauty,Lipstick,Red,Male,GCash,1,441.92,2.0,2025-09-08,2025-09-14
+P961,Product_961,MAC,Concealer,Pink,Female,Credit Card,5,2809.93,4.1,2025-11-23,2025-11-28
+P962,Product_962,Rare Beauty,Mascara,Brown,Male,Credit Card,8,244.97,3.9,2025-10-07,2025-10-13
+P963,Product_963,Rare Beauty,Concealer,Nude,Male,Cash,13,1439.31,2.9,2025-10-11,2025-10-16
+P964,Product_964,MAC,Mascara,Nude,Female,PayPal,10,1399.22,3.0,2025-02-24,2025-03-01
+P965,Product_965,MAC,Mascara,Coral,Male,Cash,19,1941.8,3.8,2025-11-05,2025-11-11
+P966,Product_966,Maybelline,Concealer,Red,Male,PayPal,1,1542.03,1.0,2025-03-16,2025-03-21
+P967,Product_967,Rare Beauty,Mascara,Nude,Female,Cash,12,2545.92,4.2,2025-10-11,2025-10-12
+P968,Product_968,Rare Beauty,Concealer,Nude,Female,GCash,16,1245.29,1.7,2025-04-10,2025-04-12
+P969,Product_969,Dior,Mascara,Red,Female,Credit Card,16,443.2,3.3,2025-09-26,2025-09-29
+P970,Product_970,Fenty Beauty,Mascara,Brown,Male,Cash,12,1564.99,4.7,2025-09-01,2025-09-03
+P971,Product_971,Dior,Foundation,Nude,Female,GCash,19,2599.42,1.3,2025-11-18,2025-11-22
+P972,Product_972,Dior,Foundation,Brown,Male,GCash,10,1172.62,4.4,2025-08-04,2025-08-08
+P973,Product_973,Rare Beauty,Lipstick,Brown,Female,GCash,17,927.56,1.7,2025-05-07,2025-05-11
+P974,Product_974,Rare Beauty,Mascara,Red,Female,GCash,2,2605.34,3.7,2025-02-10,2025-02-12
+P975,Product_975,Fenty Beauty,Lipstick,Brown,Female,Credit Card,1,2867.22,1.7,2025-10-09,2025-10-15
+P976,Product_976,Dior,Foundation,Pink,Male,GCash,12,2864.24,2.1,2025-01-21,2025-01-24
+P977,Product_977,Fenty Beauty,Blush,Pink,Female,Credit Card,18,2436.92,4.1,2025-07-30,2025-08-04
+P978,Product_978,Dior,Blush,Red,Male,GCash,17,2281.93,1.2,2025-04-27,2025-04-30
+P979,Product_979,Dior,Concealer,Coral,Female,GCash,5,1679.21,1.8,2025-12-11,2025-12-13
+P980,Product_980,Maybelline,Mascara,Coral,Female,Cash,4,584.26,4.3,2025-01-13,2025-01-15
+P981,Product_981,Dior,Foundation,Red,Male,Credit Card,11,520.37,1.2,2025-06-05,2025-06-08
+P982,Product_982,Dior,Lipstick,Coral,Male,Credit Card,7,477.94,4.9,2025-04-25,2025-05-02
+P983,Product_983,Maybelline,Lipstick,Coral,Male,Credit Card,16,2050.52,1.4,2025-12-26,2025-12-30
+P984,Product_984,Dior,Foundation,Nude,Female,Credit Card,1,1274.69,2.5,2025-09-09,2025-09-12
+P985,Product_985,Dior,Lipstick,Coral,Male,PayPal,17,1569.61,2.0,2025-11-03,2025-11-08
+P986,Product_986,Fenty Beauty,Concealer,Brown,Female,Credit Card,1,2206.7,3.1,2025-09-21,2025-09-22
+P987,Product_987,MAC,Concealer,Coral,Male,Credit Card,17,898.1,4.2,2025-09-03,2025-09-04
+P988,Product_988,Maybelline,Foundation,Nude,Male,PayPal,19,721.67,4.2,2025-03-19,2025-03-25
+P989,Product_989,Maybelline,Concealer,Pink,Female,GCash,15,2171.6,4.3,2025-06-03,2025-06-10
+P990,Product_990,Rare Beauty,Foundation,Pink,Male,GCash,6,1717.85,1.7,2025-09-13,2025-09-16
+P991,Product_991,Rare Beauty,Foundation,Nude,Female,PayPal,20,2389.87,3.4,2025-02-06,2025-02-10
+P992,Product_992,Dior,Foundation,Brown,Male,PayPal,15,2772.93,4.3,2025-10-13,2025-10-20
+P993,Product_993,Rare Beauty,Blush,Coral,Male,Credit Card,2,1012.57,4.5,2025-12-28,2025-12-30
+P994,Product_994,MAC,Lipstick,Coral,Female,Credit Card,5,999.89,1.1,2025-11-03,2025-11-07
+P995,Product_995,Maybelline,Foundation,Brown,Female,Credit Card,11,2775.3,2.0,2025-06-19,2025-06-23
+P996,Product_996,Maybelline,Blush,Pink,Female,GCash,15,498.78,4.7,2025-08-13,2025-08-19
+P997,Product_997,MAC,Mascara,Brown,Male,PayPal,13,561.82,1.9,2025-03-12,2025-03-17
+P998,Product_998,Dior,Lipstick,Nude,Male,PayPal,20,2159.66,2.0,2025-01-01,2025-01-04
+P999,Product_999,Rare Beauty,Lipstick,Pink,Male,PayPal,19,2273.15,3.8,2025-03-29,2025-04-03
+P1000,Product_1000,Fenty Beauty,Foundation,Red,Male,GCash,14,964.72,4.0,2025-10-23,2025-10-28
